@@ -129,7 +129,7 @@ public partial class StageEditorView : UserControl
             });
             if (folders.Count != 1) return;
 
-            StageSystem.MusicData.Load(folders[0].Path.LocalPath);
+            StageSystem.MusicData.Load(folders[0].Path.LocalPath, false);
             UpdateStagePreview();
         }
         catch (Exception ex)

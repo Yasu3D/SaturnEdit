@@ -13,7 +13,7 @@ public static class NoteSoundSystem
 {
     public static void Initialize()
     {
-        NoteSounds.Load(NoteSoundsDirectory);
+        NoteSounds.Load(NoteSoundsDirectory, false);
         
         foreach (EditorNoteSound noteSound in NoteSounds.Items)
         {

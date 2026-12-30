@@ -56,8 +56,8 @@ public partial class ChartPropertiesView : UserControl
             TextBoxJacket.Text = ChartSystem.Entry.JacketPath;
             TextBoxAudio.Text = ChartSystem.Entry.AudioPath;
             TextBoxVideo.Text = ChartSystem.Entry.VideoPath;
-            TextBoxAudioOffset.Text = ChartSystem.Entry.AudioOffset.ToString("0.000", CultureInfo.InvariantCulture);
-            TextBoxVideoOffset.Text = ChartSystem.Entry.VideoOffset.ToString("0.000", CultureInfo.InvariantCulture);
+            TextBoxAudioOffset.Text = ChartSystem.Entry.AudioOffset.ToString("0000.000", CultureInfo.InvariantCulture);
+            TextBoxVideoOffset.Text = ChartSystem.Entry.VideoOffset.ToString("0000.000", CultureInfo.InvariantCulture);
             
             ToggleButtonAutoReading.IsChecked = ChartSystem.Entry.AutoReading;
             ToggleButtonAutoBpmMessage.IsChecked = ChartSystem.Entry.AutoBpmMessage;
