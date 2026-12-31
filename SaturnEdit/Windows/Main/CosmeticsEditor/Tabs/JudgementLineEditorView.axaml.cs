@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Globalization;
 using System.IO;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
@@ -7,6 +8,7 @@ using Avalonia.Platform.Storage;
 using Avalonia.Threading;
 using SaturnData.Content.Cosmetics;
 using SaturnData.Utilities;
+using SaturnEdit.Controls;
 using SaturnEdit.Systems;
 using SaturnEdit.UndoRedo;
 using SaturnEdit.UndoRedo.GenericOperations;
@@ -31,6 +33,18 @@ public partial class JudgementLineColorEditorView : UserControl
             blockEvents = true;
             
             TextBoxJudgementLineColorImagePath.Text = judgementLineColor.ImagePath;
+            
+            TextBoxSessionInfoColor.Text = $"{judgementLineColor.SessionInfoColor - 0xFF000000:X6}";
+            TextBoxTopDisplayLabelColor.Text = $"{judgementLineColor.TopDisplayLabelColor - 0xFF000000:X6}";
+            TextBoxTopDisplayValueAboveBestColor.Text = $"{judgementLineColor.TopDisplayValueAboveBestColor - 0xFF000000:X6}";
+            TextBoxTopDisplayValueBelowBestColor.Text = $"{judgementLineColor.TopDisplayValueBelowBestColor - 0xFF000000:X6}";
+            TextBoxTitleColor.Text = $"{judgementLineColor.TitleColor - 0xFF000000:X6}";
+            
+            ColorPickerSessionInfoColor.Color = judgementLineColor.SessionInfoColor;
+            ColorPickerTopDisplayLabelColor.Color = judgementLineColor.TopDisplayLabelColor;
+            ColorPickerTopDisplayValueAboveBestColor.Color = judgementLineColor.TopDisplayValueAboveBestColor;
+            ColorPickerTopDisplayValueBelowBestColor.Color = judgementLineColor.TopDisplayValueBelowBestColor;
+            ColorPickerTitleColor.Color = judgementLineColor.TitleColor;
             
             bool judgementLineColorExists = File.Exists(judgementLineColor.AbsoluteImagePath);
             IconFileNotFoundWarning.IsVisible = judgementLineColor.AbsoluteImagePath != "" && !judgementLineColorExists;
@@ -133,5 +147,78 @@ public partial class JudgementLineColorEditorView : UserControl
             LoggingSystem.WriteSessionLog(ex.ToString());
         }
     }
+    
+    private void TextBoxColor_OnLostFocus(object? sender, RoutedEventArgs e)
+    {
+        if (blockEvents) return;
+        if (sender is not TextBox textBox) return;
+        if (CosmeticSystem.CosmeticItem is not JudgementLineColor judgementLineColor) return;
+
+        uint oldValue = 0xFFFFFFFF;
+        if      (textBox == TextBoxSessionInfoColor) { oldValue = judgementLineColor.SessionInfoColor; }
+        else if (textBox == TextBoxTopDisplayLabelColor) { oldValue = judgementLineColor.TopDisplayLabelColor; }
+        else if (textBox == TextBoxTopDisplayValueAboveBestColor) { oldValue = judgementLineColor.TopDisplayValueAboveBestColor; }
+        else if (textBox == TextBoxTopDisplayValueBelowBestColor) { oldValue = judgementLineColor.TopDisplayValueBelowBestColor; }
+        else if (textBox == TextBoxTitleColor) { oldValue = judgementLineColor.TitleColor; }
+        
+        uint newValue = uint.TryParse(textBox.Text, NumberStyles.HexNumber, CultureInfo.InvariantCulture, out uint result) ? result + 0xFF000000 : 0xFFDDDDDD;
+        if (oldValue == newValue) return;
+        
+        Action<uint>? action = null;
+        if      (textBox == TextBoxSessionInfoColor) { action = value => { judgementLineColor.SessionInfoColor = value; }; }
+        else if (textBox == TextBoxTopDisplayLabelColor) { action = value => { judgementLineColor.TopDisplayLabelColor = value; }; }
+        else if (textBox == TextBoxTopDisplayValueAboveBestColor) { action = value => { judgementLineColor.TopDisplayValueAboveBestColor = value; }; }
+        else if (textBox == TextBoxTopDisplayValueBelowBestColor) { action = value => { judgementLineColor.TopDisplayValueBelowBestColor = value; }; }
+        else if (textBox == TextBoxTitleColor) { action = value => { judgementLineColor.TitleColor = value; }; }
+        
+        if (action == null) return;
+        
+        UndoRedoSystem.CosmeticBranch.Push(new GenericEditOperation<uint>(action, oldValue, newValue));
+    }
+    
+    private void ColorPicker_OnColorPickFinished(object? sender, EventArgs e)
+    {
+        if (blockEvents) return;
+        if (sender is not SaturnColorPicker colorPicker) return;
+        if (CosmeticSystem.CosmeticItem is not JudgementLineColor judgementLineColor) return;
+
+        uint oldValue = 0xFFFFFFFF;
+        if      (colorPicker == ColorPickerSessionInfoColor) { oldValue = judgementLineColor.SessionInfoColor; }
+        else if (colorPicker == ColorPickerTopDisplayLabelColor) { oldValue = judgementLineColor.TopDisplayLabelColor; }
+        else if (colorPicker == ColorPickerTopDisplayValueAboveBestColor) { oldValue = judgementLineColor.TopDisplayValueAboveBestColor; }
+        else if (colorPicker == ColorPickerTopDisplayValueBelowBestColor) { oldValue = judgementLineColor.TopDisplayValueBelowBestColor; }
+        else if (colorPicker == ColorPickerTitleColor) { oldValue = judgementLineColor.TitleColor; }
+
+        uint newValue = colorPicker.Color;
+        if (oldValue == newValue) return;
+        
+        Action<uint>? action = null;
+        if      (colorPicker == ColorPickerSessionInfoColor) { action = value => { judgementLineColor.SessionInfoColor = value; }; }
+        else if (colorPicker == ColorPickerTopDisplayLabelColor) { action = value => { judgementLineColor.TopDisplayLabelColor = value; }; }
+        else if (colorPicker == ColorPickerTopDisplayValueAboveBestColor) { action = value => { judgementLineColor.TopDisplayValueAboveBestColor = value; }; }
+        else if (colorPicker == ColorPickerTopDisplayValueBelowBestColor) { action = value => { judgementLineColor.TopDisplayValueBelowBestColor = value; }; }
+        else if (colorPicker == ColorPickerTitleColor) { action = value => { judgementLineColor.TitleColor = value; }; }
+        
+        if (action == null) return;
+        
+        UndoRedoSystem.CosmeticBranch.Push(new GenericEditOperation<uint>(action, oldValue, newValue));
+    }
+    
+    private void ColorPicker_OnColorChanged(object? sender, EventArgs e)
+    {
+        if (blockEvents) return;
+        if (sender is not SaturnColorPicker colorPicker) return;
+        
+        blockEvents = true;
+        
+        if      (colorPicker == ColorPickerSessionInfoColor) { TextBoxSessionInfoColor.Text = $"{ColorPickerSessionInfoColor.Color - 0xFF000000:X6}"; }
+        else if (colorPicker == ColorPickerTopDisplayLabelColor) { TextBoxTopDisplayLabelColor.Text = $"{ColorPickerTopDisplayLabelColor.Color - 0xFF000000:X6}"; }
+        else if (colorPicker == ColorPickerTopDisplayValueAboveBestColor) { TextBoxTopDisplayValueAboveBestColor.Text = $"{ColorPickerTopDisplayValueAboveBestColor.Color - 0xFF000000:X6}"; }
+        else if (colorPicker == ColorPickerTopDisplayValueBelowBestColor) { TextBoxTopDisplayValueBelowBestColor.Text = $"{ColorPickerTopDisplayValueBelowBestColor.Color - 0xFF000000:X6}"; }
+        else if (colorPicker == ColorPickerTitleColor) { TextBoxTitleColor.Text = $"{ColorPickerTitleColor.Color - 0xFF000000:X6}"; }
+        
+        blockEvents = false;
+    }
+
 #endregion UI Event Handlers
 }

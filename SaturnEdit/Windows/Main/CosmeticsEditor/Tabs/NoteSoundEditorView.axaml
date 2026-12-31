@@ -7,12 +7,12 @@
              d:DesignWidth="800"
              d:DesignHeight="450"
              x:Class="SaturnEdit.Windows.Main.CosmeticsEditor.Tabs.NoteSoundEditorView">
-    <Grid RowDefinitions="40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,10,40,40,10,40,40"
+    <Grid RowDefinitions="40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,10,40,40,10,40,40"
           ColumnDefinitions="180,20,*,50"
           Margin="15">
         <Rectangle Grid.Row="0"
                    Grid.Column="1"
-                   Grid.RowSpan="23"
+                   Grid.RowSpan="24"
                    Fill="{DynamicResource SeparatorPrimary}"
                    Width="1"
                    HorizontalAlignment="Left" />
@@ -326,15 +326,15 @@
         <TextBlock Grid.Row="9"
                    Grid.Column="0"
                    VerticalAlignment="Center"
-                   Text="{DynamicResource CosmeticEditor.NoteSound.Property.Hold}" />
+                   Text="{DynamicResource CosmeticEditor.NoteSound.Property.HoldMarvelous}" />
         <TextBox Grid.Row="9"
                  Grid.Column="2"
-                 Name="TextBoxAudioHoldPath"
+                 Name="TextBoxAudioHoldMarvelousPath"
                  Height="30"
                  LostFocus="TextBoxPath_OnLostFocus" />
         <Button Grid.Row="9"
                 Grid.Column="3"
-                Name="ButtonAudioHoldPath"
+                Name="ButtonAudioHoldMarvelousPath"
                 Classes="Themed Square Outlined"
                 HorizontalAlignment="Left"
                 Margin="5,0,0,0"
@@ -346,7 +346,7 @@
         </Button>
         <icon:FluentIcon Grid.Row="9"
                          Grid.Column="0"
-                         Name="IconFileNotFoundWarningAudioHold"
+                         Name="IconFileNotFoundWarningAudioHoldMarvelous"
                          HorizontalAlignment="Right"
                          Margin="0,0,10,0"
                          Icon="Warning"
@@ -363,15 +363,15 @@
         <TextBlock Grid.Row="10"
                    Grid.Column="0"
                    VerticalAlignment="Center"
-                   Text="{DynamicResource CosmeticEditor.NoteSound.Property.HoldMarvelous}" />
+                   Text="{DynamicResource CosmeticEditor.NoteSound.Property.HoldGood}" />
         <TextBox Grid.Row="10"
                  Grid.Column="2"
-                 Name="TextBoxAudioHoldMarvelousPath"
+                 Name="TextBoxAudioHoldGoodPath"
                  Height="30"
                  LostFocus="TextBoxPath_OnLostFocus" />
         <Button Grid.Row="10"
                 Grid.Column="3"
-                Name="ButtonAudioHoldMarvelousPath"
+                Name="ButtonAudioHoldGoodPath"
                 Classes="Themed Square Outlined"
                 HorizontalAlignment="Left"
                 Margin="5,0,0,0"
@@ -383,7 +383,7 @@
         </Button>
         <icon:FluentIcon Grid.Row="10"
                          Grid.Column="0"
-                         Name="IconFileNotFoundWarningAudioHoldMarvelous"
+                         Name="IconFileNotFoundWarningAudioHoldGood"
                          HorizontalAlignment="Right"
                          Margin="0,0,10,0"
                          Icon="Warning"
@@ -400,15 +400,15 @@
         <TextBlock Grid.Row="11"
                    Grid.Column="0"
                    VerticalAlignment="Center"
-                   Text="{DynamicResource CosmeticEditor.NoteSound.Property.HoldGood}" />
+                   Text="{DynamicResource CosmeticEditor.NoteSound.Property.HoldSurfaceMarvelous}" />
         <TextBox Grid.Row="11"
                  Grid.Column="2"
-                 Name="TextBoxAudioHoldGoodPath"
+                 Name="TextBoxAudioHoldSurfaceMarvelousPath"
                  Height="30"
                  LostFocus="TextBoxPath_OnLostFocus" />
         <Button Grid.Row="11"
                 Grid.Column="3"
-                Name="ButtonAudioHoldGoodPath"
+                Name="ButtonAudioHoldSurfaceMarvelousPath"
                 Classes="Themed Square Outlined"
                 HorizontalAlignment="Left"
                 Margin="5,0,0,0"
@@ -420,7 +420,7 @@
         </Button>
         <icon:FluentIcon Grid.Row="11"
                          Grid.Column="0"
-                         Name="IconFileNotFoundWarningAudioHoldGood"
+                         Name="IconFileNotFoundWarningAudioHold"
                          HorizontalAlignment="Right"
                          Margin="0,0,10,0"
                          Icon="Warning"
@@ -437,15 +437,15 @@
         <TextBlock Grid.Row="12"
                    Grid.Column="0"
                    VerticalAlignment="Center"
-                   Text="{DynamicResource CosmeticEditor.NoteSound.Property.ReHold}" />
+                   Text="{DynamicResource CosmeticEditor.NoteSound.Property.HoldSurfaceGood}" />
         <TextBox Grid.Row="12"
                  Grid.Column="2"
-                 Name="TextBoxAudioReHoldPath"
+                 Name="TextBoxAudioHoldSurfaceGoodPath"
                  Height="30"
                  LostFocus="TextBoxPath_OnLostFocus" />
         <Button Grid.Row="12"
                 Grid.Column="3"
-                Name="ButtonAudioReHoldPath"
+                Name="ButtonAudioHoldSurfaceGoodPath"
                 Classes="Themed Square Outlined"
                 HorizontalAlignment="Left"
                 Margin="5,0,0,0"
@@ -457,7 +457,7 @@
         </Button>
         <icon:FluentIcon Grid.Row="12"
                          Grid.Column="0"
-                         Name="IconFileNotFoundWarningAudioReHold"
+                         Name="IconFileNotFoundWarningAudioHoldSurfaceGood"
                          HorizontalAlignment="Right"
                          Margin="0,0,10,0"
                          Icon="Warning"
@@ -619,44 +619,81 @@
             </ToolTip.Tip>
         </icon:FluentIcon>
         
-        <TextBlock Grid.Row="18"
+        <TextBlock Grid.Row="17"
                    Grid.Column="0"
                    VerticalAlignment="Center"
-                   Text="{DynamicResource CosmeticEditor.NoteSound.Property.HoldLoopStartTime}" />
-        <TextBox Grid.Row="18"
+                   Text="{DynamicResource CosmeticEditor.NoteSound.Property.Damage}" />
+        <TextBox Grid.Row="17"
                  Grid.Column="2"
-                 Name="TextBoxHoldLoopStartTime"
+                 Name="TextBoxAudioDamagePath"
                  Height="30"
-                 LostFocus="TextBoxHoldLoopStartTime_OnLostFocus" />
+                 LostFocus="TextBoxPath_OnLostFocus" />
+        <Button Grid.Row="17"
+                Grid.Column="3"
+                Name="ButtonAudioDamagePath"
+                Classes="Themed Square Outlined"
+                HorizontalAlignment="Left"
+                Margin="5,0,0,0"
+                Click="ButtonPickFile_OnClick">
+            <ToolTip.Tip>
+                <TextBlock Text="{DynamicResource Generic.PickFile}" />
+            </ToolTip.Tip>
+            <icon:FluentIcon Icon="FolderOpen" />
+        </Button>
+        <icon:FluentIcon Grid.Row="17"
+                         Grid.Column="0"
+                         Name="IconFileNotFoundWarningAudioDamage"
+                         HorizontalAlignment="Right"
+                         Margin="0,0,10,0"
+                         Icon="Warning"
+                         Foreground="{DynamicResource ForegroundWarning}">
+            <ToolTip.Tip>
+                <StackPanel>
+                    <TextBlock Text="{DynamicResource Generic.FileNotFoundWarning}" />
+                    <TextBlock Text="{DynamicResource Generic.FileNotFoundWarning.Description}"
+                               Foreground="{DynamicResource ForegroundSecondary}" />
+                </StackPanel>
+            </ToolTip.Tip>
+        </icon:FluentIcon>
         
         <TextBlock Grid.Row="19"
                    Grid.Column="0"
                    VerticalAlignment="Center"
-                   Text="{DynamicResource CosmeticEditor.NoteSound.Property.HoldLoopEndTime}" />
+                   Text="{DynamicResource CosmeticEditor.NoteSound.Property.HoldSurfaceMarvelousLoopStartTime}" />
         <TextBox Grid.Row="19"
                  Grid.Column="2"
-                 Name="TextBoxHoldLoopEndTime"
+                 Name="TextBoxHoldSurfaceMarvelousLoopStartTime"
                  Height="30"
-                 LostFocus="TextBoxHoldLoopEndTime_OnLostFocus" />
+                 LostFocus="TextBoxHoldSurfaceMarvelousLoopStartTime_OnLostFocus" />
         
-        <TextBlock Grid.Row="21"
+        <TextBlock Grid.Row="20"
                    Grid.Column="0"
                    VerticalAlignment="Center"
-                   Text="{DynamicResource CosmeticEditor.NoteSound.Property.ReHoldLoopStartTime}" />
-        <TextBox Grid.Row="21"
+                   Text="{DynamicResource CosmeticEditor.NoteSound.Property.HoldSurfaceMarvelousLoopEndTime}" />
+        <TextBox Grid.Row="20"
                  Grid.Column="2"
-                 Name="TextBoxReHoldLoopStartTime"
+                 Name="TextBoxHoldSurfaceMarvelousLoopEndTime"
                  Height="30"
-                 LostFocus="TextBoxReHoldLoopStartTime_OnLostFocus" />
+                 LostFocus="TextBoxHoldSurfaceMarvelousLoopEndTime_OnLostFocus" />
         
         <TextBlock Grid.Row="22"
                    Grid.Column="0"
                    VerticalAlignment="Center"
-                   Text="{DynamicResource CosmeticEditor.NoteSound.Property.ReHoldLoopEndTime}" />
+                   Text="{DynamicResource CosmeticEditor.NoteSound.Property.HoldSurfaceGoodLoopStartTime}" />
         <TextBox Grid.Row="22"
                  Grid.Column="2"
-                 Name="TextBoxReHoldLoopEndTime"
+                 Name="TextBoxHoldSurfaceGoodLoopStartTime"
                  Height="30"
-                 LostFocus="TextBoxReHoldLoopEndTime_OnLostFocus" />
+                 LostFocus="TextBoxHoldSurfaceGoodLoopStartTime_OnLostFocus" />
+        
+        <TextBlock Grid.Row="23"
+                   Grid.Column="0"
+                   VerticalAlignment="Center"
+                   Text="{DynamicResource CosmeticEditor.NoteSound.Property.HoldSurfaceGoodLoopEndTime}" />
+        <TextBox Grid.Row="23"
+                 Grid.Column="2"
+                 Name="TextBoxHoldSurfaceGoodLoopEndTime"
+                 Height="30"
+                 LostFocus="TextBoxHoldSurfaceGoodLoopEndTime_OnLostFocus" />
     </Grid>
 </UserControl>

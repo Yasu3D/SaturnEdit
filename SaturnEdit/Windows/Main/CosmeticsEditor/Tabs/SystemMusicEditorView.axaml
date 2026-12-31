@@ -7,12 +7,12 @@
              d:DesignWidth="800"
              d:DesignHeight="450"
              x:Class="SaturnEdit.Windows.Main.CosmeticsEditor.Tabs.SystemMusicEditorView">
-    <Grid RowDefinitions="40,40,40,40,40,40,40"
+    <Grid RowDefinitions="40,40,40,40,40,40,40,40"
           ColumnDefinitions="220,20,*,50"
           Margin="15">
         <Rectangle Grid.Row="0"
                    Grid.Column="1"
-                   Grid.RowSpan="7"
+                   Grid.RowSpan="8"
                    Fill="{DynamicResource SeparatorPrimary}"
                    Width="1"
                    HorizontalAlignment="Left" />
@@ -215,13 +215,50 @@
         <TextBlock Grid.Row="6"
                    Grid.Column="0"
                    VerticalAlignment="Center"
-                   Text="{DynamicResource CosmeticEditor.SystemMusic.Property.AudioSeeYouPath}" />
+                   Text="{DynamicResource CosmeticEditor.SystemMusic.Property.AudioMyRoomPath}" />
         <TextBox Grid.Row="6"
+                 Grid.Column="2"
+                 Name="TextBoxAudioMyRoomPath"
+                 Height="30"
+                 LostFocus="TextBoxPath_OnLostFocus" />
+        <Button Grid.Row="6"
+                Grid.Column="3"
+                Name="ButtonAudioMyRoomPath"
+                Classes="Themed Square Outlined"
+                HorizontalAlignment="Left"
+                Margin="5,0,0,0"
+                Click="ButtonPickFile_OnClick">
+            <ToolTip.Tip>
+                <TextBlock Text="{DynamicResource Generic.PickFile}" />
+            </ToolTip.Tip>
+            <icon:FluentIcon Icon="FolderOpen" />
+        </Button>
+        <icon:FluentIcon Grid.Row="6"
+                         Grid.Column="0"
+                         Name="IconFileNotFoundWarningAudioMyRoom"
+                         HorizontalAlignment="Right"
+                         Margin="0,0,10,0"
+                         Icon="Warning"
+                         Foreground="{DynamicResource ForegroundWarning}">
+            <ToolTip.Tip>
+                <StackPanel>
+                    <TextBlock Text="{DynamicResource Generic.FileNotFoundWarning}" />
+                    <TextBlock Text="{DynamicResource Generic.FileNotFoundWarning.Description}"
+                               Foreground="{DynamicResource ForegroundSecondary}" />
+                </StackPanel>
+            </ToolTip.Tip>
+        </icon:FluentIcon>
+        
+        <TextBlock Grid.Row="7"
+                   Grid.Column="0"
+                   VerticalAlignment="Center"
+                   Text="{DynamicResource CosmeticEditor.SystemMusic.Property.AudioSeeYouPath}" />
+        <TextBox Grid.Row="7"
                  Grid.Column="2"
                  Name="TextBoxAudioSeeYouPath"
                  Height="30"
                  LostFocus="TextBoxPath_OnLostFocus" />
-        <Button Grid.Row="6"
+        <Button Grid.Row="7"
                 Grid.Column="3"
                 Name="ButtonAudioSeeYouPath"
                 Classes="Themed Square Outlined"
@@ -233,7 +270,7 @@
             </ToolTip.Tip>
             <icon:FluentIcon Icon="FolderOpen" />
         </Button>
-        <icon:FluentIcon Grid.Row="6"
+        <icon:FluentIcon Grid.Row="7"
                          Grid.Column="0"
                          Name="IconFileNotFoundWarningAudioSeeYou"
                          HorizontalAlignment="Right"

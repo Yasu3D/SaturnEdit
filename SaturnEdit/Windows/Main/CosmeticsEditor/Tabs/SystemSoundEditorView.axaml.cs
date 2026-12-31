@@ -32,71 +32,77 @@ public partial class SystemSoundEditorView : UserControl
 
             TextBoxArtist.Text = systemSound.Artist;
 
-            TextBoxAudioLoginPath.Text                  = systemSound.AudioLoginPath;
-            TextBoxAudioLoginCardSuccessPath.Text       = systemSound.AudioLoginCardSuccessPath;
-            TextBoxAudioLoginCardErrorPath.Text         = systemSound.AudioLoginCardErrorPath;
-            TextBoxAudioCycleModePath.Text              = systemSound.AudioCycleModePath;
-            TextBoxAudioCycleFolderPath.Text            = systemSound.AudioCycleFolderPath;
-            TextBoxAudioCycleSongPath.Text              = systemSound.AudioCycleSongPath;
-            TextBoxAudioCycleOptionPath.Text            = systemSound.AudioCycleOptionPath;
-            TextBoxAudioSelectOkPath.Text               = systemSound.AudioSelectOkPath;
-            TextBoxAudioSelectBackPath.Text             = systemSound.AudioSelectBackPath;
-            TextBoxAudioSelectDeniedPath.Text           = systemSound.AudioSelectDeniedPath;
-            TextBoxAudioSelectDecidePath.Text           = systemSound.AudioSelectDecidePath;
-            TextBoxAudioSelectPreviewSongPath.Text      = systemSound.AudioSelectPreviewSongPath;
-            TextBoxAudioSelectStartSongPath.Text        = systemSound.AudioSelectStartSongPath;
-            TextBoxAudioSelectStartSongAltPath.Text     = systemSound.AudioSelectStartSongAltPath;
-            TextBoxAudioFavoriteAddPath.Text            = systemSound.AudioFavoriteAddPath;
-            TextBoxAudioFavoriteRemovePath.Text         = systemSound.AudioFavoriteRemovePath;
-            TextBoxAudioLevelUpCountPath.Text           = systemSound.AudioLevelUpCountPath;
-            TextBoxAudioLevelUpFinishedPath.Text        = systemSound.AudioLevelUpFinishedPath;
-            TextBoxAudioResultScoreCountPath.Text       = systemSound.AudioResultScoreCountPath;
-            TextBoxAudioResultScoreFinishedPath.Text    = systemSound.AudioResultScoreFinishedPath;
-            TextBoxAudioResultRateBadPath.Text          = systemSound.AudioResultRateBadPath;
-            TextBoxAudioResultRateGoodPath.Text         = systemSound.AudioResultRateGoodPath;
-            TextBoxAudioRhythmGameReadyPath.Text        = systemSound.AudioRhythmGameReadyPath;
-            TextBoxAudioRhythmGameFailPath.Text         = systemSound.AudioRhythmGameFailPath;
-            TextBoxAudioRhythmGameClearPath.Text        = systemSound.AudioRhythmGameClearPath;
+            TextBoxAudioAlertBadPath.Text = systemSound.AudioAlertBadPath;
+            TextBoxAudioAlertGoodPath.Text = systemSound.AudioAlertGoodPath;
+            TextBoxAudioLoginPath.Text = systemSound.AudioLoginPath;
+            TextBoxAudioLoginCardSuccessPath.Text = systemSound.AudioLoginCardSuccessPath;
+            TextBoxAudioLoginCardErrorPath.Text = systemSound.AudioLoginCardErrorPath;
+            TextBoxAudioCycleModePath.Text = systemSound.AudioCycleModePath;
+            TextBoxAudioCycleFolderPath.Text = systemSound.AudioCycleFolderPath;
+            TextBoxAudioCycleSongPath.Text = systemSound.AudioCycleSongPath;
+            TextBoxAudioCycleOptionPath.Text = systemSound.AudioCycleOptionPath;
+            TextBoxAudioSelectOkPath.Text = systemSound.AudioSelectOkPath;
+            TextBoxAudioSelectBackPath.Text = systemSound.AudioSelectBackPath;
+            TextBoxAudioSelectDeniedPath.Text = systemSound.AudioSelectDeniedPath;
+            TextBoxAudioSelectDecidePath.Text = systemSound.AudioSelectDecidePath;
+            TextBoxAudioSelectPreviewSongPath.Text = systemSound.AudioSelectPreviewSongPath;
+            TextBoxAudioSelectStartSongPath.Text = systemSound.AudioSelectStartSongPath;
+            TextBoxAudioSelectStartSongAltPath.Text = systemSound.AudioSelectStartSongAltPath;
+            TextBoxAudioFavoriteAddPath.Text = systemSound.AudioFavoriteAddPath;
+            TextBoxAudioFavoriteRemovePath.Text = systemSound.AudioFavoriteRemovePath;
+            TextBoxAudioLevelUpCountPath.Text = systemSound.AudioLevelUpCountPath;
+            TextBoxAudioLevelUpCountEndPath.Text = systemSound.AudioLevelUpCountEndPath;
+            TextBoxAudioGateCountPath.Text = systemSound.AudioGateCountPath;
+            TextBoxAudioGateCountEndPath.Text = systemSound.AudioGateCountEndPath;
+            TextBoxAudioItemGetPath.Text = systemSound.AudioItemGetPath;
+            TextBoxAudioStageUpClearPath.Text = systemSound.AudioStageUpClearPath;
+            TextBoxAudioResultScoreCountPath.Text = systemSound.AudioResultScoreCountPath;
+            TextBoxAudioResultScoreCountEndPath.Text = systemSound.AudioResultScoreCountEndPath;
+            TextBoxAudioResultRateBadPath.Text = systemSound.AudioResultRateBadPath;
+            TextBoxAudioResultRateGoodPath.Text = systemSound.AudioResultRateGoodPath;
+            TextBoxAudioRhythmGameReadyPath.Text = systemSound.AudioRhythmGameReadyPath;
+            TextBoxAudioRhythmGameFailPath.Text = systemSound.AudioRhythmGameFailPath;
+            TextBoxAudioRhythmGameClearPath.Text = systemSound.AudioRhythmGameClearPath;
             TextBoxAudioRhythmGameSpecialClearPath.Text = systemSound.AudioRhythmGameSpecialClearPath;
-            TextBoxAudioTimerWarningPath.Text           = systemSound.AudioTimerWarningPath;
-            TextBoxAudioTextboxAppearPath.Text          = systemSound.AudioTextboxAppearPath;
-            TextBoxAudioMessageAlertPath.Text           = systemSound.AudioMessageAlertPath;
-            TextBoxAudioWindmillSwitchPath.Text         = systemSound.AudioWindmillSwitchPath;
-            TextBoxAudioStageUpClearPath.Text           = systemSound.AudioStageUpClearPath;
-            TextBoxAudioItemGetPath.Text                = systemSound.AudioItemGetPath;
-
-            IconFileNotFoundWarningAudioLogin.IsVisible                  = systemSound.AudioLoginPath                  != "" && !File.Exists(systemSound.AbsoluteAudioLoginPath);
-            IconFileNotFoundWarningAudioLoginCardSuccess.IsVisible       = systemSound.AudioLoginCardSuccessPath       != "" && !File.Exists(systemSound.AbsoluteAudioLoginCardSuccessPath);
-            IconFileNotFoundWarningAudioLoginCardError.IsVisible         = systemSound.AudioLoginCardErrorPath         != "" && !File.Exists(systemSound.AbsoluteAudioLoginCardErrorPath);
-            IconFileNotFoundWarningAudioCycleMode.IsVisible              = systemSound.AudioCycleModePath              != "" && !File.Exists(systemSound.AbsoluteAudioCycleModePath);
-            IconFileNotFoundWarningAudioCycleFolder.IsVisible            = systemSound.AudioCycleFolderPath            != "" && !File.Exists(systemSound.AbsoluteAudioCycleFolderPath);
-            IconFileNotFoundWarningAudioCycleSong.IsVisible              = systemSound.AudioCycleSongPath              != "" && !File.Exists(systemSound.AbsoluteAudioCycleSongPath);
-            IconFileNotFoundWarningAudioCycleOption.IsVisible            = systemSound.AudioCycleOptionPath            != "" && !File.Exists(systemSound.AbsoluteAudioCycleOptionPath);
-            IconFileNotFoundWarningAudioSelectOk.IsVisible               = systemSound.AudioSelectOkPath               != "" && !File.Exists(systemSound.AbsoluteAudioSelectOkPath);
-            IconFileNotFoundWarningAudioSelectBack.IsVisible             = systemSound.AudioSelectBackPath             != "" && !File.Exists(systemSound.AbsoluteAudioSelectBackPath);
-            IconFileNotFoundWarningAudioSelectDenied.IsVisible           = systemSound.AudioSelectDeniedPath           != "" && !File.Exists(systemSound.AbsoluteAudioSelectDeniedPath);
-            IconFileNotFoundWarningAudioSelectDecide.IsVisible           = systemSound.AudioSelectDecidePath           != "" && !File.Exists(systemSound.AbsoluteAudioSelectDecidePath);
-            IconFileNotFoundWarningAudioSelectPreviewSong.IsVisible      = systemSound.AudioSelectPreviewSongPath      != "" && !File.Exists(systemSound.AbsoluteAudioSelectPreviewSongPath);
-            IconFileNotFoundWarningAudioSelectStartSong.IsVisible        = systemSound.AudioSelectStartSongPath        != "" && !File.Exists(systemSound.AbsoluteAudioSelectStartSongPath);
-            IconFileNotFoundWarningAudioSelectStartSongAlt.IsVisible     = systemSound.AudioSelectStartSongAltPath     != "" && !File.Exists(systemSound.AbsoluteAudioSelectStartSongAltPath);
-            IconFileNotFoundWarningAudioFavoriteAdd.IsVisible            = systemSound.AudioFavoriteAddPath            != "" && !File.Exists(systemSound.AbsoluteAudioFavoriteAddPath);
-            IconFileNotFoundWarningAudioFavoriteRemove.IsVisible         = systemSound.AudioFavoriteRemovePath         != "" && !File.Exists(systemSound.AbsoluteAudioFavoriteRemovePath);
-            IconFileNotFoundWarningAudioLevelUpCount.IsVisible           = systemSound.AudioLevelUpCountPath           != "" && !File.Exists(systemSound.AbsoluteAudioLevelUpCountPath);
-            IconFileNotFoundWarningAudioLevelUpFinished.IsVisible        = systemSound.AudioLevelUpFinishedPath        != "" && !File.Exists(systemSound.AbsoluteAudioLevelUpFinishedPath);
-            IconFileNotFoundWarningAudioResultScoreCount.IsVisible       = systemSound.AudioResultScoreCountPath       != "" && !File.Exists(systemSound.AbsoluteAudioResultScoreCountPath);
-            IconFileNotFoundWarningAudioResultScoreFinished.IsVisible    = systemSound.AudioResultScoreFinishedPath    != "" && !File.Exists(systemSound.AbsoluteAudioResultScoreFinishedPath);
-            IconFileNotFoundWarningAudioResultRateBad.IsVisible          = systemSound.AudioResultRateBadPath          != "" && !File.Exists(systemSound.AbsoluteAudioResultRateBadPath);
-            IconFileNotFoundWarningAudioResultRateGood.IsVisible         = systemSound.AudioResultRateGoodPath         != "" && !File.Exists(systemSound.AbsoluteAudioResultRateGoodPath);
-            IconFileNotFoundWarningAudioRhythmGameReady.IsVisible        = systemSound.AudioRhythmGameReadyPath        != "" && !File.Exists(systemSound.AbsoluteAudioRhythmGameReadyPath);
-            IconFileNotFoundWarningAudioRhythmGameFail.IsVisible         = systemSound.AudioRhythmGameFailPath         != "" && !File.Exists(systemSound.AbsoluteAudioRhythmGameFailPath);
-            IconFileNotFoundWarningAudioRhythmGameClear.IsVisible        = systemSound.AudioRhythmGameClearPath        != "" && !File.Exists(systemSound.AbsoluteAudioRhythmGameClearPath);
-            IconFileNotFoundWarningAudioRhythmGameSpecialClear.IsVisible = systemSound.AudioRhythmGameSpecialClearPath != "" && !File.Exists(systemSound.AbsoluteAudioRhythmGameSpecialClearPath);
-            IconFileNotFoundWarningAudioTimerWarning.IsVisible           = systemSound.AudioTimerWarningPath           != "" && !File.Exists(systemSound.AbsoluteAudioTimerWarningPath);
-            IconFileNotFoundWarningAudioTextboxAppear.IsVisible          = systemSound.AudioTextboxAppearPath          != "" && !File.Exists(systemSound.AbsoluteAudioTextboxAppearPath);
-            IconFileNotFoundWarningAudioMessageAlert.IsVisible           = systemSound.AudioMessageAlertPath           != "" && !File.Exists(systemSound.AbsoluteAudioMessageAlertPath);
-            IconFileNotFoundWarningAudioWindmillSwitch.IsVisible         = systemSound.AudioWindmillSwitchPath         != "" && !File.Exists(systemSound.AbsoluteAudioWindmillSwitchPath);
-            IconFileNotFoundWarningAudioStageUpClear.IsVisible           = systemSound.AudioStageUpClearPath           != "" && !File.Exists(systemSound.AbsoluteAudioStageUpClearPath);
-            IconFileNotFoundWarningAudioItemGet.IsVisible                = systemSound.AudioItemGetPath                != "" && !File.Exists(systemSound.AbsoluteAudioItemGetPath);
+            TextBoxAudioTimerWarningPath.Text = systemSound.AudioTimerWarningPath;
+            TextBoxAudioTextboxAppearPath.Text = systemSound.AudioTextboxAppearPath;
+            TextBoxAudioWindmillSwitchPath.Text = systemSound.AudioWindmillSwitchPath;
+            
+            IconFileNotFoundWarningAudioAlertBad.IsVisible = systemSound.AudioAlertBadPath != "" && !File.Exists(systemSound.AudioAlertBadPath);
+            IconFileNotFoundWarningAudioAlertGood.IsVisible = systemSound.AudioAlertGoodPath != "" && !File.Exists(systemSound.AudioAlertGoodPath);
+            IconFileNotFoundWarningAudioLogin.IsVisible = systemSound.AudioLoginPath != "" && !File.Exists(systemSound.AudioLoginPath);
+            IconFileNotFoundWarningAudioLoginCardSuccess.IsVisible = systemSound.AudioLoginCardSuccessPath != "" && !File.Exists(systemSound.AudioLoginCardSuccessPath);
+            IconFileNotFoundWarningAudioLoginCardError.IsVisible = systemSound.AudioLoginCardErrorPath != "" && !File.Exists(systemSound.AudioLoginCardErrorPath);
+            IconFileNotFoundWarningAudioCycleMode.IsVisible = systemSound.AudioCycleModePath != "" && !File.Exists(systemSound.AudioCycleModePath);
+            IconFileNotFoundWarningAudioCycleFolder.IsVisible = systemSound.AudioCycleFolderPath != "" && !File.Exists(systemSound.AudioCycleFolderPath);
+            IconFileNotFoundWarningAudioCycleSong.IsVisible = systemSound.AudioCycleSongPath != "" && !File.Exists(systemSound.AudioCycleSongPath);
+            IconFileNotFoundWarningAudioCycleOption.IsVisible = systemSound.AudioCycleOptionPath != "" && !File.Exists(systemSound.AudioCycleOptionPath);
+            IconFileNotFoundWarningAudioSelectOk.IsVisible = systemSound.AudioSelectOkPath != "" && !File.Exists(systemSound.AudioSelectOkPath);
+            IconFileNotFoundWarningAudioSelectBack.IsVisible = systemSound.AudioSelectBackPath != "" && !File.Exists(systemSound.AudioSelectBackPath);
+            IconFileNotFoundWarningAudioSelectDenied.IsVisible = systemSound.AudioSelectDeniedPath != "" && !File.Exists(systemSound.AudioSelectDeniedPath);
+            IconFileNotFoundWarningAudioSelectDecide.IsVisible = systemSound.AudioSelectDecidePath != "" && !File.Exists(systemSound.AudioSelectDecidePath);
+            IconFileNotFoundWarningAudioSelectPreviewSong.IsVisible = systemSound.AudioSelectPreviewSongPath != "" && !File.Exists(systemSound.AudioSelectPreviewSongPath);
+            IconFileNotFoundWarningAudioSelectStartSong.IsVisible = systemSound.AudioSelectStartSongPath != "" && !File.Exists(systemSound.AudioSelectStartSongPath);
+            IconFileNotFoundWarningAudioSelectStartSongAlt.IsVisible = systemSound.AudioSelectStartSongAltPath != "" && !File.Exists(systemSound.AudioSelectStartSongAltPath);
+            IconFileNotFoundWarningAudioFavoriteAdd.IsVisible = systemSound.AudioFavoriteAddPath != "" && !File.Exists(systemSound.AudioFavoriteAddPath);
+            IconFileNotFoundWarningAudioFavoriteRemove.IsVisible = systemSound.AudioFavoriteRemovePath != "" && !File.Exists(systemSound.AudioFavoriteRemovePath);
+            IconFileNotFoundWarningAudioLevelUpCount.IsVisible = systemSound.AudioLevelUpCountPath != "" && !File.Exists(systemSound.AudioLevelUpCountPath);
+            IconFileNotFoundWarningAudioLevelUpCountEnd.IsVisible = systemSound.AudioLevelUpCountEndPath != "" && !File.Exists(systemSound.AudioLevelUpCountEndPath);
+            IconFileNotFoundWarningAudioGateCount.IsVisible = systemSound.AudioGateCountPath != "" && !File.Exists(systemSound.AudioGateCountPath);
+            IconFileNotFoundWarningAudioGateCountEnd.IsVisible = systemSound.AudioGateCountEndPath != "" && !File.Exists(systemSound.AudioGateCountEndPath);
+            IconFileNotFoundWarningAudioItemGet.IsVisible = systemSound.AudioItemGetPath != "" && !File.Exists(systemSound.AudioItemGetPath);
+            IconFileNotFoundWarningAudioStageUpClear.IsVisible = systemSound.AudioStageUpClearPath != "" && !File.Exists(systemSound.AudioStageUpClearPath);
+            IconFileNotFoundWarningAudioResultScoreCount.IsVisible = systemSound.AudioResultScoreCountPath != "" && !File.Exists(systemSound.AudioResultScoreCountPath);
+            IconFileNotFoundWarningAudioResultScoreCountEnd.IsVisible = systemSound.AudioResultScoreCountEndPath != "" && !File.Exists(systemSound.AudioResultScoreCountEndPath);
+            IconFileNotFoundWarningAudioResultRateBad.IsVisible = systemSound.AudioResultRateBadPath != "" && !File.Exists(systemSound.AudioResultRateBadPath);
+            IconFileNotFoundWarningAudioResultRateGood.IsVisible = systemSound.AudioResultRateGoodPath != "" && !File.Exists(systemSound.AudioResultRateGoodPath);
+            IconFileNotFoundWarningAudioRhythmGameReady.IsVisible = systemSound.AudioRhythmGameReadyPath != "" && !File.Exists(systemSound.AudioRhythmGameReadyPath);
+            IconFileNotFoundWarningAudioRhythmGameFail.IsVisible = systemSound.AudioRhythmGameFailPath != "" && !File.Exists(systemSound.AudioRhythmGameFailPath);
+            IconFileNotFoundWarningAudioRhythmGameClear.IsVisible = systemSound.AudioRhythmGameClearPath != "" && !File.Exists(systemSound.AudioRhythmGameClearPath);
+            IconFileNotFoundWarningAudioRhythmGameSpecialClear.IsVisible = systemSound.AudioRhythmGameSpecialClearPath != "" && !File.Exists(systemSound.AudioRhythmGameSpecialClearPath);
+            IconFileNotFoundWarningAudioTimerWarning.IsVisible = systemSound.AudioTimerWarningPath != "" && !File.Exists(systemSound.AudioTimerWarningPath);
+            IconFileNotFoundWarningAudioTextboxAppear.IsVisible = systemSound.AudioTextboxAppearPath != "" && !File.Exists(systemSound.AudioTextboxAppearPath);
+            IconFileNotFoundWarningAudioWindmillSwitch.IsVisible = systemSound.AudioWindmillSwitchPath != "" && !File.Exists(systemSound.AudioWindmillSwitchPath);
             
             blockEvents = false;
         });
@@ -144,38 +150,41 @@ public partial class SystemSoundEditorView : UserControl
         if (CosmeticSystem.CosmeticItem is not SystemSound systemSound) return;
         
         string oldValue = "";
-        if      (textBox == TextBoxAudioLoginPath)                  { oldValue = systemSound.AudioLoginPath; }
-        else if (textBox == TextBoxAudioLoginCardSuccessPath)       { oldValue = systemSound.AudioLoginCardSuccessPath; }
-        else if (textBox == TextBoxAudioLoginCardErrorPath)         { oldValue = systemSound.AudioLoginCardErrorPath; }
-        else if (textBox == TextBoxAudioCycleModePath)              { oldValue = systemSound.AudioCycleModePath; }
-        else if (textBox == TextBoxAudioCycleFolderPath)            { oldValue = systemSound.AudioCycleFolderPath; }
-        else if (textBox == TextBoxAudioCycleSongPath)              { oldValue = systemSound.AudioCycleSongPath; }
-        else if (textBox == TextBoxAudioCycleOptionPath)            { oldValue = systemSound.AudioCycleOptionPath; }
-        else if (textBox == TextBoxAudioSelectOkPath)               { oldValue = systemSound.AudioSelectOkPath; }
-        else if (textBox == TextBoxAudioSelectBackPath)             { oldValue = systemSound.AudioSelectBackPath; }
-        else if (textBox == TextBoxAudioSelectDeniedPath)           { oldValue = systemSound.AudioSelectDeniedPath; }
-        else if (textBox == TextBoxAudioSelectDecidePath)           { oldValue = systemSound.AudioSelectDecidePath; }
-        else if (textBox == TextBoxAudioSelectPreviewSongPath)      { oldValue = systemSound.AudioSelectPreviewSongPath; }
-        else if (textBox == TextBoxAudioSelectStartSongPath)        { oldValue = systemSound.AudioSelectStartSongPath; }
-        else if (textBox == TextBoxAudioSelectStartSongAltPath)     { oldValue = systemSound.AudioSelectStartSongAltPath; }
-        else if (textBox == TextBoxAudioFavoriteAddPath)            { oldValue = systemSound.AudioFavoriteAddPath; }
-        else if (textBox == TextBoxAudioFavoriteRemovePath)         { oldValue = systemSound.AudioFavoriteRemovePath; }
-        else if (textBox == TextBoxAudioLevelUpCountPath)           { oldValue = systemSound.AudioLevelUpCountPath; }
-        else if (textBox == TextBoxAudioLevelUpFinishedPath)        { oldValue = systemSound.AudioLevelUpFinishedPath; }
-        else if (textBox == TextBoxAudioResultScoreCountPath)       { oldValue = systemSound.AudioResultScoreCountPath; }
-        else if (textBox == TextBoxAudioResultScoreFinishedPath)    { oldValue = systemSound.AudioResultScoreFinishedPath; }
-        else if (textBox == TextBoxAudioResultRateBadPath)          { oldValue = systemSound.AudioResultRateBadPath; }
-        else if (textBox == TextBoxAudioResultRateGoodPath)         { oldValue = systemSound.AudioResultRateGoodPath; }
-        else if (textBox == TextBoxAudioRhythmGameReadyPath)        { oldValue = systemSound.AudioRhythmGameReadyPath; }
-        else if (textBox == TextBoxAudioRhythmGameFailPath)         { oldValue = systemSound.AudioRhythmGameFailPath; }
-        else if (textBox == TextBoxAudioRhythmGameClearPath)        { oldValue = systemSound.AudioRhythmGameClearPath; }
+        if (textBox == TextBoxAudioAlertBadPath) { oldValue = systemSound.AudioAlertBadPath; }
+        else if (textBox == TextBoxAudioAlertGoodPath) { oldValue = systemSound.AudioAlertGoodPath; }
+        else if (textBox == TextBoxAudioLoginPath) { oldValue = systemSound.AudioLoginPath; }
+        else if (textBox == TextBoxAudioLoginCardSuccessPath) { oldValue = systemSound.AudioLoginCardSuccessPath; }
+        else if (textBox == TextBoxAudioLoginCardErrorPath) { oldValue = systemSound.AudioLoginCardErrorPath; }
+        else if (textBox == TextBoxAudioCycleModePath) { oldValue = systemSound.AudioCycleModePath; }
+        else if (textBox == TextBoxAudioCycleFolderPath) { oldValue = systemSound.AudioCycleFolderPath; }
+        else if (textBox == TextBoxAudioCycleSongPath) { oldValue = systemSound.AudioCycleSongPath; }
+        else if (textBox == TextBoxAudioCycleOptionPath) { oldValue = systemSound.AudioCycleOptionPath; }
+        else if (textBox == TextBoxAudioSelectOkPath) { oldValue = systemSound.AudioSelectOkPath; }
+        else if (textBox == TextBoxAudioSelectBackPath) { oldValue = systemSound.AudioSelectBackPath; }
+        else if (textBox == TextBoxAudioSelectDeniedPath) { oldValue = systemSound.AudioSelectDeniedPath; }
+        else if (textBox == TextBoxAudioSelectDecidePath) { oldValue = systemSound.AudioSelectDecidePath; }
+        else if (textBox == TextBoxAudioSelectPreviewSongPath) { oldValue = systemSound.AudioSelectPreviewSongPath; }
+        else if (textBox == TextBoxAudioSelectStartSongPath) { oldValue = systemSound.AudioSelectStartSongPath; }
+        else if (textBox == TextBoxAudioSelectStartSongAltPath) { oldValue = systemSound.AudioSelectStartSongAltPath; }
+        else if (textBox == TextBoxAudioFavoriteAddPath) { oldValue = systemSound.AudioFavoriteAddPath; }
+        else if (textBox == TextBoxAudioFavoriteRemovePath) { oldValue = systemSound.AudioFavoriteRemovePath; }
+        else if (textBox == TextBoxAudioLevelUpCountPath) { oldValue = systemSound.AudioLevelUpCountPath; }
+        else if (textBox == TextBoxAudioLevelUpCountEndPath) { oldValue = systemSound.AudioLevelUpCountEndPath; }
+        else if (textBox == TextBoxAudioGateCountPath) { oldValue = systemSound.AudioGateCountPath; }
+        else if (textBox == TextBoxAudioGateCountEndPath) { oldValue = systemSound.AudioGateCountEndPath; }
+        else if (textBox == TextBoxAudioItemGetPath) { oldValue = systemSound.AudioItemGetPath; }
+        else if (textBox == TextBoxAudioStageUpClearPath) { oldValue = systemSound.AudioStageUpClearPath; }
+        else if (textBox == TextBoxAudioResultScoreCountPath) { oldValue = systemSound.AudioResultScoreCountPath; }
+        else if (textBox == TextBoxAudioResultScoreCountEndPath) { oldValue = systemSound.AudioResultScoreCountEndPath; }
+        else if (textBox == TextBoxAudioResultRateBadPath) { oldValue = systemSound.AudioResultRateBadPath; }
+        else if (textBox == TextBoxAudioResultRateGoodPath) { oldValue = systemSound.AudioResultRateGoodPath; }
+        else if (textBox == TextBoxAudioRhythmGameReadyPath) { oldValue = systemSound.AudioRhythmGameReadyPath; }
+        else if (textBox == TextBoxAudioRhythmGameFailPath) { oldValue = systemSound.AudioRhythmGameFailPath; }
+        else if (textBox == TextBoxAudioRhythmGameClearPath) { oldValue = systemSound.AudioRhythmGameClearPath; }
         else if (textBox == TextBoxAudioRhythmGameSpecialClearPath) { oldValue = systemSound.AudioRhythmGameSpecialClearPath; }
-        else if (textBox == TextBoxAudioTimerWarningPath)           { oldValue = systemSound.AudioTimerWarningPath; }
-        else if (textBox == TextBoxAudioTextboxAppearPath)          { oldValue = systemSound.AudioTextboxAppearPath; }
-        else if (textBox == TextBoxAudioMessageAlertPath)           { oldValue = systemSound.AudioMessageAlertPath; }
-        else if (textBox == TextBoxAudioWindmillSwitchPath)         { oldValue = systemSound.AudioWindmillSwitchPath; }
-        else if (textBox == TextBoxAudioStageUpClearPath)           { oldValue = systemSound.AudioStageUpClearPath; }
-        else if (textBox == TextBoxAudioItemGetPath)                { oldValue = systemSound.AudioItemGetPath; }
+        else if (textBox == TextBoxAudioTimerWarningPath) { oldValue = systemSound.AudioTimerWarningPath; }
+        else if (textBox == TextBoxAudioTextboxAppearPath) { oldValue = systemSound.AudioTextboxAppearPath; }
+        else if (textBox == TextBoxAudioWindmillSwitchPath) { oldValue = systemSound.AudioWindmillSwitchPath; }
         
         string newValue = textBox.Text ?? "";
         if (oldValue == newValue)
@@ -186,38 +195,42 @@ public partial class SystemSoundEditorView : UserControl
         }
 
         Action<string>? action = null;
-        if      (textBox == TextBoxAudioLoginPath)                  { action = value => { systemSound.AudioLoginPath = value; }; }
-        else if (textBox == TextBoxAudioLoginCardSuccessPath)       { action = value => { systemSound.AudioLoginCardSuccessPath = value; }; }
-        else if (textBox == TextBoxAudioLoginCardErrorPath)         { action = value => { systemSound.AudioLoginCardErrorPath = value; }; }
-        else if (textBox == TextBoxAudioCycleModePath)              { action = value => { systemSound.AudioCycleModePath = value; }; }
-        else if (textBox == TextBoxAudioCycleFolderPath)            { action = value => { systemSound.AudioCycleFolderPath = value; }; }
-        else if (textBox == TextBoxAudioCycleSongPath)              { action = value => { systemSound.AudioCycleSongPath = value; }; }
-        else if (textBox == TextBoxAudioCycleOptionPath)            { action = value => { systemSound.AudioCycleOptionPath = value; }; }
-        else if (textBox == TextBoxAudioSelectOkPath)               { action = value => { systemSound.AudioSelectOkPath = value; }; }
-        else if (textBox == TextBoxAudioSelectBackPath)             { action = value => { systemSound.AudioSelectBackPath = value; }; }
-        else if (textBox == TextBoxAudioSelectDeniedPath)           { action = value => { systemSound.AudioSelectDeniedPath = value; }; }
-        else if (textBox == TextBoxAudioSelectDecidePath)           { action = value => { systemSound.AudioSelectDecidePath = value; }; }
-        else if (textBox == TextBoxAudioSelectPreviewSongPath)      { action = value => { systemSound.AudioSelectPreviewSongPath = value; }; }
-        else if (textBox == TextBoxAudioSelectStartSongPath)        { action = value => { systemSound.AudioSelectStartSongPath = value; }; }
-        else if (textBox == TextBoxAudioSelectStartSongAltPath)     { action = value => { systemSound.AudioSelectStartSongAltPath = value; }; }
-        else if (textBox == TextBoxAudioFavoriteAddPath)            { action = value => { systemSound.AudioFavoriteAddPath = value; }; }
-        else if (textBox == TextBoxAudioFavoriteRemovePath)         { action = value => { systemSound.AudioFavoriteRemovePath = value; }; }
-        else if (textBox == TextBoxAudioLevelUpCountPath)           { action = value => { systemSound.AudioLevelUpCountPath = value; }; }
-        else if (textBox == TextBoxAudioLevelUpFinishedPath)        { action = value => { systemSound.AudioLevelUpFinishedPath = value; }; }
-        else if (textBox == TextBoxAudioResultScoreCountPath)       { action = value => { systemSound.AudioResultScoreCountPath = value; }; }
-        else if (textBox == TextBoxAudioResultScoreFinishedPath)    { action = value => { systemSound.AudioResultScoreFinishedPath = value; }; }
-        else if (textBox == TextBoxAudioResultRateBadPath)          { action = value => { systemSound.AudioResultRateBadPath = value; }; }
-        else if (textBox == TextBoxAudioResultRateGoodPath)         { action = value => { systemSound.AudioResultRateGoodPath = value; }; }
-        else if (textBox == TextBoxAudioRhythmGameReadyPath)        { action = value => { systemSound.AudioRhythmGameReadyPath = value; }; }
-        else if (textBox == TextBoxAudioRhythmGameFailPath)         { action = value => { systemSound.AudioRhythmGameFailPath = value; }; }
-        else if (textBox == TextBoxAudioRhythmGameClearPath)        { action = value => { systemSound.AudioRhythmGameClearPath = value; }; }
+        if (textBox == TextBoxAudioAlertBadPath) { action = value => { systemSound.AudioAlertBadPath = value; }; }
+        else if (textBox == TextBoxAudioAlertGoodPath) { action = value => { systemSound.AudioAlertGoodPath = value; }; }
+        else if (textBox == TextBoxAudioLoginPath) { action = value => { systemSound.AudioLoginPath = value; }; }
+        else if (textBox == TextBoxAudioLoginCardSuccessPath) { action = value => { systemSound.AudioLoginCardSuccessPath = value; }; }
+        else if (textBox == TextBoxAudioLoginCardErrorPath) { action = value => { systemSound.AudioLoginCardErrorPath = value; }; }
+        else if (textBox == TextBoxAudioCycleModePath) { action = value => { systemSound.AudioCycleModePath = value; }; }
+        else if (textBox == TextBoxAudioCycleFolderPath) { action = value => { systemSound.AudioCycleFolderPath = value; }; }
+        else if (textBox == TextBoxAudioCycleSongPath) { action = value => { systemSound.AudioCycleSongPath = value; }; }
+        else if (textBox == TextBoxAudioCycleOptionPath) { action = value => { systemSound.AudioCycleOptionPath = value; }; }
+        else if (textBox == TextBoxAudioSelectOkPath) { action = value => { systemSound.AudioSelectOkPath = value; }; }
+        else if (textBox == TextBoxAudioSelectBackPath) { action = value => { systemSound.AudioSelectBackPath = value; }; }
+        else if (textBox == TextBoxAudioSelectDeniedPath) { action = value => { systemSound.AudioSelectDeniedPath = value; }; }
+        else if (textBox == TextBoxAudioSelectDecidePath) { action = value => { systemSound.AudioSelectDecidePath = value; }; }
+        else if (textBox == TextBoxAudioSelectPreviewSongPath) { action = value => { systemSound.AudioSelectPreviewSongPath = value; }; }
+        else if (textBox == TextBoxAudioSelectStartSongPath) { action = value => { systemSound.AudioSelectStartSongPath = value; }; }
+        else if (textBox == TextBoxAudioSelectStartSongAltPath) { action = value => { systemSound.AudioSelectStartSongAltPath = value; }; }
+        else if (textBox == TextBoxAudioFavoriteAddPath) { action = value => { systemSound.AudioFavoriteAddPath = value; }; }
+        else if (textBox == TextBoxAudioFavoriteRemovePath) { action = value => { systemSound.AudioFavoriteRemovePath = value; }; }
+        else if (textBox == TextBoxAudioLevelUpCountPath) { action = value => { systemSound.AudioLevelUpCountPath = value; }; }
+        else if (textBox == TextBoxAudioLevelUpCountEndPath) { action = value => { systemSound.AudioLevelUpCountEndPath = value; }; }
+        else if (textBox == TextBoxAudioGateCountPath) { action = value => { systemSound.AudioGateCountPath = value; }; }
+        else if (textBox == TextBoxAudioGateCountEndPath) { action = value => { systemSound.AudioGateCountEndPath = value; }; }
+        else if (textBox == TextBoxAudioItemGetPath) { action = value => { systemSound.AudioItemGetPath = value; }; }
+        else if (textBox == TextBoxAudioStageUpClearPath) { action = value => { systemSound.AudioStageUpClearPath = value; }; }
+        else if (textBox == TextBoxAudioResultScoreCountPath) { action = value => { systemSound.AudioResultScoreCountPath = value; }; }
+        else if (textBox == TextBoxAudioResultScoreCountEndPath) { action = value => { systemSound.AudioResultScoreCountEndPath = value; }; }
+        else if (textBox == TextBoxAudioResultRateBadPath) { action = value => { systemSound.AudioResultRateBadPath = value; }; }
+        else if (textBox == TextBoxAudioResultRateGoodPath) { action = value => { systemSound.AudioResultRateGoodPath = value; }; }
+        else if (textBox == TextBoxAudioRhythmGameReadyPath) { action = value => { systemSound.AudioRhythmGameReadyPath = value; }; }
+        else if (textBox == TextBoxAudioRhythmGameFailPath) { action = value => { systemSound.AudioRhythmGameFailPath = value; }; }
+        else if (textBox == TextBoxAudioRhythmGameClearPath) { action = value => { systemSound.AudioRhythmGameClearPath = value; }; }
         else if (textBox == TextBoxAudioRhythmGameSpecialClearPath) { action = value => { systemSound.AudioRhythmGameSpecialClearPath = value; }; }
-        else if (textBox == TextBoxAudioTimerWarningPath)           { action = value => { systemSound.AudioTimerWarningPath = value; }; }
-        else if (textBox == TextBoxAudioTextboxAppearPath)          { action = value => { systemSound.AudioTextboxAppearPath = value; }; }
-        else if (textBox == TextBoxAudioMessageAlertPath)           { action = value => { systemSound.AudioMessageAlertPath = value; }; }
-        else if (textBox == TextBoxAudioWindmillSwitchPath)         { action = value => { systemSound.AudioWindmillSwitchPath = value; }; }
-        else if (textBox == TextBoxAudioStageUpClearPath)           { action = value => { systemSound.AudioStageUpClearPath = value; }; }
-        else if (textBox == TextBoxAudioItemGetPath)                { action = value => { systemSound.AudioItemGetPath = value; }; }
+        else if (textBox == TextBoxAudioTimerWarningPath) { action = value => { systemSound.AudioTimerWarningPath = value; }; }
+        else if (textBox == TextBoxAudioTextboxAppearPath) { action = value => { systemSound.AudioTextboxAppearPath = value; }; }
+        else if (textBox == TextBoxAudioWindmillSwitchPath) { action = value => { systemSound.AudioWindmillSwitchPath = value; }; }
+        
         if (action == null) return;
 
         UndoRedoSystem.CosmeticBranch.Push(new GenericEditOperation<string>(action, oldValue, newValue));
@@ -236,165 +249,181 @@ public partial class SystemSoundEditorView : UserControl
 
             string? oldAbsolutePath = null;
             string? oldLocalPath = null;
-            if (button == ButtonAudioLoginPath)
+
+            if (button == ButtonAudioAlertBadPath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioLoginPath;
+                oldAbsolutePath = systemSound[SystemSoundType.AlertBad];
+                oldLocalPath = systemSound.AudioAlertBadPath;
+            }
+            else if (button == ButtonAudioAlertGoodPath)
+            {
+                oldAbsolutePath = systemSound[SystemSoundType.AlertGood];
+                oldLocalPath = systemSound.AudioAlertGoodPath;
+            }
+            else if (button == ButtonAudioLoginPath)
+            {
+                oldAbsolutePath = systemSound[SystemSoundType.Login];
                 oldLocalPath = systemSound.AudioLoginPath;
             }
             else if (button == ButtonAudioLoginCardSuccessPath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioLoginCardSuccessPath;
+                oldAbsolutePath = systemSound[SystemSoundType.LoginCardSuccess];
                 oldLocalPath = systemSound.AudioLoginCardSuccessPath;
             }
             else if (button == ButtonAudioLoginCardErrorPath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioLoginCardErrorPath;
+                oldAbsolutePath = systemSound[SystemSoundType.LoginCardError];
                 oldLocalPath = systemSound.AudioLoginCardErrorPath;
             }
             else if (button == ButtonAudioCycleModePath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioCycleModePath;
+                oldAbsolutePath = systemSound[SystemSoundType.CycleMode];
                 oldLocalPath = systemSound.AudioCycleModePath;
             }
             else if (button == ButtonAudioCycleFolderPath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioCycleFolderPath;
+                oldAbsolutePath = systemSound[SystemSoundType.CycleFolder];
                 oldLocalPath = systemSound.AudioCycleFolderPath;
             }
             else if (button == ButtonAudioCycleSongPath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioCycleSongPath;
+                oldAbsolutePath = systemSound[SystemSoundType.CycleSong];
                 oldLocalPath = systemSound.AudioCycleSongPath;
             }
             else if (button == ButtonAudioCycleOptionPath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioCycleOptionPath;
+                oldAbsolutePath = systemSound[SystemSoundType.CycleOption];
                 oldLocalPath = systemSound.AudioCycleOptionPath;
             }
             else if (button == ButtonAudioSelectOkPath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioSelectOkPath;
+                oldAbsolutePath = systemSound[SystemSoundType.SelectOk];
                 oldLocalPath = systemSound.AudioSelectOkPath;
             }
             else if (button == ButtonAudioSelectBackPath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioSelectBackPath;
+                oldAbsolutePath = systemSound[SystemSoundType.SelectBack];
                 oldLocalPath = systemSound.AudioSelectBackPath;
             }
             else if (button == ButtonAudioSelectDeniedPath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioSelectDeniedPath;
+                oldAbsolutePath = systemSound[SystemSoundType.SelectDenied];
                 oldLocalPath = systemSound.AudioSelectDeniedPath;
             }
             else if (button == ButtonAudioSelectDecidePath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioSelectDecidePath;
+                oldAbsolutePath = systemSound[SystemSoundType.SelectDecide];
                 oldLocalPath = systemSound.AudioSelectDecidePath;
             }
             else if (button == ButtonAudioSelectPreviewSongPath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioSelectPreviewSongPath;
+                oldAbsolutePath = systemSound[SystemSoundType.SelectPreviewSong];
                 oldLocalPath = systemSound.AudioSelectPreviewSongPath;
             }
             else if (button == ButtonAudioSelectStartSongPath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioSelectStartSongPath;
+                oldAbsolutePath = systemSound[SystemSoundType.SelectStartSong];
                 oldLocalPath = systemSound.AudioSelectStartSongPath;
             }
             else if (button == ButtonAudioSelectStartSongAltPath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioSelectStartSongAltPath;
+                oldAbsolutePath = systemSound[SystemSoundType.SelectStartSongAlt];
                 oldLocalPath = systemSound.AudioSelectStartSongAltPath;
             }
             else if (button == ButtonAudioFavoriteAddPath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioFavoriteAddPath;
+                oldAbsolutePath = systemSound[SystemSoundType.FavoriteAdd];
                 oldLocalPath = systemSound.AudioFavoriteAddPath;
             }
             else if (button == ButtonAudioFavoriteRemovePath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioFavoriteRemovePath;
+                oldAbsolutePath = systemSound[SystemSoundType.FavoriteRemove];
                 oldLocalPath = systemSound.AudioFavoriteRemovePath;
             }
             else if (button == ButtonAudioLevelUpCountPath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioLevelUpCountPath;
+                oldAbsolutePath = systemSound[SystemSoundType.LevelUpCount];
                 oldLocalPath = systemSound.AudioLevelUpCountPath;
             }
-            else if (button == ButtonAudioLevelUpFinishedPath)
+            else if (button == ButtonAudioLevelUpCountEndPath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioLevelUpFinishedPath;
-                oldLocalPath = systemSound.AudioLevelUpFinishedPath;
+                oldAbsolutePath = systemSound[SystemSoundType.LevelUpCountEnd];
+                oldLocalPath = systemSound.AudioLevelUpCountEndPath;
+            }
+            else if (button == ButtonAudioGateCountPath)
+            {
+                oldAbsolutePath = systemSound[SystemSoundType.GateCount];
+                oldLocalPath = systemSound.AudioGateCountPath;
+            }
+            else if (button == ButtonAudioGateCountEndPath)
+            {
+                oldAbsolutePath = systemSound[SystemSoundType.GateCountEnd];
+                oldLocalPath = systemSound.AudioGateCountEndPath;
+            }
+            else if (button == ButtonAudioItemGetPath)
+            {
+                oldAbsolutePath = systemSound[SystemSoundType.ItemGet];
+                oldLocalPath = systemSound.AudioItemGetPath;
+            }
+            else if (button == ButtonAudioStageUpClearPath)
+            {
+                oldAbsolutePath = systemSound[SystemSoundType.StageUpClear];
+                oldLocalPath = systemSound.AudioStageUpClearPath;
             }
             else if (button == ButtonAudioResultScoreCountPath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioResultScoreCountPath;
+                oldAbsolutePath = systemSound[SystemSoundType.ResultScoreCount];
                 oldLocalPath = systemSound.AudioResultScoreCountPath;
             }
-            else if (button == ButtonAudioResultScoreFinishedPath)
+            else if (button == ButtonAudioResultScoreCountEndPath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioResultScoreFinishedPath;
-                oldLocalPath = systemSound.AudioResultScoreFinishedPath;
+                oldAbsolutePath = systemSound[SystemSoundType.ResultScoreCountEnd];
+                oldLocalPath = systemSound.AudioResultScoreCountEndPath;
             }
             else if (button == ButtonAudioResultRateBadPath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioResultRateBadPath;
+                oldAbsolutePath = systemSound[SystemSoundType.ResultRateBad];
                 oldLocalPath = systemSound.AudioResultRateBadPath;
             }
             else if (button == ButtonAudioResultRateGoodPath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioResultRateGoodPath;
+                oldAbsolutePath = systemSound[SystemSoundType.ResultRateGood];
                 oldLocalPath = systemSound.AudioResultRateGoodPath;
             }
             else if (button == ButtonAudioRhythmGameReadyPath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioRhythmGameReadyPath;
+                oldAbsolutePath = systemSound[SystemSoundType.RhythmGameReady];
                 oldLocalPath = systemSound.AudioRhythmGameReadyPath;
             }
             else if (button == ButtonAudioRhythmGameFailPath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioRhythmGameFailPath;
+                oldAbsolutePath = systemSound[SystemSoundType.RhythmGameFail];
                 oldLocalPath = systemSound.AudioRhythmGameFailPath;
             }
             else if (button == ButtonAudioRhythmGameClearPath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioRhythmGameClearPath;
+                oldAbsolutePath = systemSound[SystemSoundType.RhythmGameClear];
                 oldLocalPath = systemSound.AudioRhythmGameClearPath;
             }
             else if (button == ButtonAudioRhythmGameSpecialClearPath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioRhythmGameSpecialClearPath;
+                oldAbsolutePath = systemSound[SystemSoundType.RhythmGameSpecialClear];
                 oldLocalPath = systemSound.AudioRhythmGameSpecialClearPath;
             }
             else if (button == ButtonAudioTimerWarningPath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioTimerWarningPath;
+                oldAbsolutePath = systemSound[SystemSoundType.TimerWarning];
                 oldLocalPath = systemSound.AudioTimerWarningPath;
             }
             else if (button == ButtonAudioTextboxAppearPath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioTextboxAppearPath;
+                oldAbsolutePath = systemSound[SystemSoundType.TextboxAppear];
                 oldLocalPath = systemSound.AudioTextboxAppearPath;
-            }
-            else if (button == ButtonAudioMessageAlertPath)
-            {
-                oldAbsolutePath = systemSound.AbsoluteAudioMessageAlertPath;
-                oldLocalPath = systemSound.AudioMessageAlertPath;
             }
             else if (button == ButtonAudioWindmillSwitchPath)
             {
-                oldAbsolutePath = systemSound.AbsoluteAudioWindmillSwitchPath;
+                oldAbsolutePath = systemSound[SystemSoundType.WindmillSwitch];
                 oldLocalPath = systemSound.AudioWindmillSwitchPath;
-            }
-            else if (button == ButtonAudioStageUpClearPath)
-            {
-                oldAbsolutePath = systemSound.AbsoluteAudioStageUpClearPath;
-                oldLocalPath = systemSound.AudioStageUpClearPath;
-            }
-            else if (button == ButtonAudioItemGetPath)
-            {
-                oldAbsolutePath = systemSound.AbsoluteAudioItemGetPath;
-                oldLocalPath = systemSound.AudioItemGetPath;
             }
 
             if (oldAbsolutePath == null) return;
@@ -422,38 +451,41 @@ public partial class SystemSoundEditorView : UserControl
             }
 
             Action<string>? action = null;
-            if (button == ButtonAudioLoginPath)                       { action = value => { systemSound.AudioLoginPath = value; }; }
-            else if (button == ButtonAudioLoginCardSuccessPath)       { action = value => { systemSound.AudioLoginCardSuccessPath = value; }; }
-            else if (button == ButtonAudioLoginCardErrorPath)         { action = value => { systemSound.AudioLoginCardErrorPath = value; }; }
-            else if (button == ButtonAudioCycleModePath)              { action = value => { systemSound.AudioCycleModePath = value; }; }
-            else if (button == ButtonAudioCycleFolderPath)            { action = value => { systemSound.AudioCycleFolderPath = value; }; }
-            else if (button == ButtonAudioCycleSongPath)              { action = value => { systemSound.AudioCycleSongPath = value; }; }
-            else if (button == ButtonAudioCycleOptionPath)            { action = value => { systemSound.AudioCycleOptionPath = value; }; }
-            else if (button == ButtonAudioSelectOkPath)               { action = value => { systemSound.AudioSelectOkPath = value; }; }
-            else if (button == ButtonAudioSelectBackPath)             { action = value => { systemSound.AudioSelectBackPath = value; }; }
-            else if (button == ButtonAudioSelectDeniedPath)           { action = value => { systemSound.AudioSelectDeniedPath = value; }; }
-            else if (button == ButtonAudioSelectDecidePath)           { action = value => { systemSound.AudioSelectDecidePath = value; }; }
-            else if (button == ButtonAudioSelectPreviewSongPath)      { action = value => { systemSound.AudioSelectPreviewSongPath = value; }; }
-            else if (button == ButtonAudioSelectStartSongPath)        { action = value => { systemSound.AudioSelectStartSongPath = value; }; }
-            else if (button == ButtonAudioSelectStartSongAltPath)     { action = value => { systemSound.AudioSelectStartSongAltPath = value; }; }
-            else if (button == ButtonAudioFavoriteAddPath)            { action = value => { systemSound.AudioFavoriteAddPath = value; }; }
-            else if (button == ButtonAudioFavoriteRemovePath)         { action = value => { systemSound.AudioFavoriteRemovePath = value; }; }
-            else if (button == ButtonAudioLevelUpCountPath)           { action = value => { systemSound.AudioLevelUpCountPath = value; }; }
-            else if (button == ButtonAudioLevelUpFinishedPath)        { action = value => { systemSound.AudioLevelUpFinishedPath = value; }; }
-            else if (button == ButtonAudioResultScoreCountPath)       { action = value => { systemSound.AudioResultScoreCountPath = value; }; }
-            else if (button == ButtonAudioResultScoreFinishedPath)    { action = value => { systemSound.AudioResultScoreFinishedPath = value; }; }
-            else if (button == ButtonAudioResultRateBadPath)          { action = value => { systemSound.AudioResultRateBadPath = value; }; }
-            else if (button == ButtonAudioResultRateGoodPath)         { action = value => { systemSound.AudioResultRateGoodPath = value; }; }
-            else if (button == ButtonAudioRhythmGameReadyPath)        { action = value => { systemSound.AudioRhythmGameReadyPath = value; }; }
-            else if (button == ButtonAudioRhythmGameFailPath)         { action = value => { systemSound.AudioRhythmGameFailPath = value; }; }
-            else if (button == ButtonAudioRhythmGameClearPath)        { action = value => { systemSound.AudioRhythmGameClearPath = value; }; }
+            if (button == ButtonAudioAlertBadPath) { action = value => { systemSound.AudioAlertBadPath = value; }; }
+            else if (button == ButtonAudioAlertGoodPath) { action = value => { systemSound.AudioAlertGoodPath = value; }; }
+            else if (button == ButtonAudioLoginPath) { action = value => { systemSound.AudioLoginPath = value; }; }
+            else if (button == ButtonAudioLoginCardSuccessPath) { action = value => { systemSound.AudioLoginCardSuccessPath = value; }; }
+            else if (button == ButtonAudioLoginCardErrorPath) { action = value => { systemSound.AudioLoginCardErrorPath = value; }; }
+            else if (button == ButtonAudioCycleModePath) { action = value => { systemSound.AudioCycleModePath = value; }; }
+            else if (button == ButtonAudioCycleFolderPath) { action = value => { systemSound.AudioCycleFolderPath = value; }; }
+            else if (button == ButtonAudioCycleSongPath) { action = value => { systemSound.AudioCycleSongPath = value; }; }
+            else if (button == ButtonAudioCycleOptionPath) { action = value => { systemSound.AudioCycleOptionPath = value; }; }
+            else if (button == ButtonAudioSelectOkPath) { action = value => { systemSound.AudioSelectOkPath = value; }; }
+            else if (button == ButtonAudioSelectBackPath) { action = value => { systemSound.AudioSelectBackPath = value; }; }
+            else if (button == ButtonAudioSelectDeniedPath) { action = value => { systemSound.AudioSelectDeniedPath = value; }; }
+            else if (button == ButtonAudioSelectDecidePath) { action = value => { systemSound.AudioSelectDecidePath = value; }; }
+            else if (button == ButtonAudioSelectPreviewSongPath) { action = value => { systemSound.AudioSelectPreviewSongPath = value; }; }
+            else if (button == ButtonAudioSelectStartSongPath) { action = value => { systemSound.AudioSelectStartSongPath = value; }; }
+            else if (button == ButtonAudioSelectStartSongAltPath) { action = value => { systemSound.AudioSelectStartSongAltPath = value; }; }
+            else if (button == ButtonAudioFavoriteAddPath) { action = value => { systemSound.AudioFavoriteAddPath = value; }; }
+            else if (button == ButtonAudioFavoriteRemovePath) { action = value => { systemSound.AudioFavoriteRemovePath = value; }; }
+            else if (button == ButtonAudioLevelUpCountPath) { action = value => { systemSound.AudioLevelUpCountPath = value; }; }
+            else if (button == ButtonAudioLevelUpCountEndPath) { action = value => { systemSound.AudioLevelUpCountEndPath = value; }; }
+            else if (button == ButtonAudioGateCountPath) { action = value => { systemSound.AudioGateCountPath = value; }; }
+            else if (button == ButtonAudioGateCountEndPath) { action = value => { systemSound.AudioGateCountEndPath = value; }; }
+            else if (button == ButtonAudioItemGetPath) { action = value => { systemSound.AudioItemGetPath = value; }; }
+            else if (button == ButtonAudioStageUpClearPath) { action = value => { systemSound.AudioStageUpClearPath = value; }; }
+            else if (button == ButtonAudioResultScoreCountPath) { action = value => { systemSound.AudioResultScoreCountPath = value; }; }
+            else if (button == ButtonAudioResultScoreCountEndPath) { action = value => { systemSound.AudioResultScoreCountEndPath = value; }; }
+            else if (button == ButtonAudioResultRateBadPath) { action = value => { systemSound.AudioResultRateBadPath = value; }; }
+            else if (button == ButtonAudioResultRateGoodPath) { action = value => { systemSound.AudioResultRateGoodPath = value; }; }
+            else if (button == ButtonAudioRhythmGameReadyPath) { action = value => { systemSound.AudioRhythmGameReadyPath = value; }; }
+            else if (button == ButtonAudioRhythmGameFailPath) { action = value => { systemSound.AudioRhythmGameFailPath = value; }; }
+            else if (button == ButtonAudioRhythmGameClearPath) { action = value => { systemSound.AudioRhythmGameClearPath = value; }; }
             else if (button == ButtonAudioRhythmGameSpecialClearPath) { action = value => { systemSound.AudioRhythmGameSpecialClearPath = value; }; }
-            else if (button == ButtonAudioTimerWarningPath)           { action = value => { systemSound.AudioTimerWarningPath = value; }; }
-            else if (button == ButtonAudioTextboxAppearPath)          { action = value => { systemSound.AudioTextboxAppearPath = value; }; }
-            else if (button == ButtonAudioMessageAlertPath)           { action = value => { systemSound.AudioMessageAlertPath = value; }; }
-            else if (button == ButtonAudioWindmillSwitchPath)         { action = value => { systemSound.AudioWindmillSwitchPath = value; }; }
-            else if (button == ButtonAudioStageUpClearPath)           { action = value => { systemSound.AudioStageUpClearPath = value; }; }
-            else if (button == ButtonAudioItemGetPath)                { action = value => { systemSound.AudioItemGetPath = value; }; }
+            else if (button == ButtonAudioTimerWarningPath) { action = value => { systemSound.AudioTimerWarningPath = value; }; }
+            else if (button == ButtonAudioTextboxAppearPath) { action = value => { systemSound.AudioTextboxAppearPath = value; }; }
+            else if (button == ButtonAudioWindmillSwitchPath) { action = value => { systemSound.AudioWindmillSwitchPath = value; }; }
             
             if (action == null) return;
             

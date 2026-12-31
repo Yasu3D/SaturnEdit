@@ -37,14 +37,16 @@ public partial class SystemMusicEditorView : UserControl
             TextBoxAudioResultPath.Text        = systemMusic.AudioResultPath;
             TextBoxAudioStageUpSelectPath.Text = systemMusic.AudioStageUpSelectPath;
             TextBoxAudioStageUpSecretPath.Text = systemMusic.AudioStageUpSecretPath;
+            TextBoxAudioMyRoomPath.Text        = systemMusic.AudioMyRoomPath;
             TextBoxAudioSeeYouPath.Text        = systemMusic.AudioSeeYouPath;
             
-            IconFileNotFoundWarningAudioAttract.IsVisible       = systemMusic.AudioAttractPath       != "" && !File.Exists(systemMusic.AudioAttractPath);
-            IconFileNotFoundWarningAudioSelect.IsVisible        = systemMusic.AudioSelectPath        != "" && !File.Exists(systemMusic.AudioSelectPath);
-            IconFileNotFoundWarningAudioResult.IsVisible        = systemMusic.AudioResultPath        != "" && !File.Exists(systemMusic.AudioResultPath);
-            IconFileNotFoundWarningAudioStageUpSelect.IsVisible = systemMusic.AudioStageUpSelectPath != "" && !File.Exists(systemMusic.AudioStageUpSelectPath);
-            IconFileNotFoundWarningAudioStageUpSecret.IsVisible = systemMusic.AudioStageUpSecretPath != "" && !File.Exists(systemMusic.AudioStageUpSecretPath);
-            IconFileNotFoundWarningAudioSeeYou.IsVisible        = systemMusic.AudioSeeYouPath        != "" && !File.Exists(systemMusic.AudioSeeYouPath);
+            IconFileNotFoundWarningAudioAttract.IsVisible       = systemMusic.AudioAttractPath       != "" && !File.Exists(systemMusic[SystemMusicType.Attract]);
+            IconFileNotFoundWarningAudioSelect.IsVisible        = systemMusic.AudioSelectPath        != "" && !File.Exists(systemMusic[SystemMusicType.Select]);
+            IconFileNotFoundWarningAudioResult.IsVisible        = systemMusic.AudioResultPath        != "" && !File.Exists(systemMusic[SystemMusicType.Result]);
+            IconFileNotFoundWarningAudioStageUpSelect.IsVisible = systemMusic.AudioStageUpSelectPath != "" && !File.Exists(systemMusic[SystemMusicType.StageUpSelect]);
+            IconFileNotFoundWarningAudioStageUpSecret.IsVisible = systemMusic.AudioStageUpSecretPath != "" && !File.Exists(systemMusic[SystemMusicType.StageUpSecret]);
+            IconFileNotFoundWarningAudioMyRoom.IsVisible        = systemMusic.AudioMyRoomPath        != "" && !File.Exists(systemMusic[SystemMusicType.MyRoom]);
+            IconFileNotFoundWarningAudioSeeYou.IsVisible        = systemMusic.AudioSeeYouPath        != "" && !File.Exists(systemMusic[SystemMusicType.SeeYou]);
             
             blockEvents = false;
         });
@@ -98,6 +100,7 @@ public partial class SystemMusicEditorView : UserControl
         else if (textBox == TextBoxAudioResultPath)        { oldValue = systemMusic.AudioResultPath; }
         else if (textBox == TextBoxAudioStageUpSelectPath) { oldValue = systemMusic.AudioStageUpSelectPath; }
         else if (textBox == TextBoxAudioStageUpSecretPath) { oldValue = systemMusic.AudioStageUpSecretPath; }
+        else if (textBox == TextBoxAudioMyRoomPath)        { oldValue = systemMusic.AudioMyRoomPath; }
         else if (textBox == TextBoxAudioSeeYouPath)        { oldValue = systemMusic.AudioSeeYouPath; }
                 
         string newValue = textBox.Text ?? "";
@@ -114,6 +117,7 @@ public partial class SystemMusicEditorView : UserControl
         else if (textBox == TextBoxAudioResultPath)        { action = value => { systemMusic.AudioResultPath = value; }; }
         else if (textBox == TextBoxAudioStageUpSelectPath) { action = value => { systemMusic.AudioStageUpSelectPath = value; }; }
         else if (textBox == TextBoxAudioStageUpSecretPath) { action = value => { systemMusic.AudioStageUpSecretPath = value; }; }
+        else if (textBox == TextBoxAudioMyRoomPath)        { action = value => { systemMusic.AudioMyRoomPath = value; }; }
         else if (textBox == TextBoxAudioSeeYouPath)        { action = value => { systemMusic.AudioSeeYouPath = value; }; }
 
         if (action == null) return;
@@ -136,32 +140,37 @@ public partial class SystemMusicEditorView : UserControl
             string? oldLocalPath = null;
             if (button == ButtonAudioAttractPath)
             {
-                oldAbsolutePath = systemMusic.AbsoluteAudioAttractPath;
+                oldAbsolutePath = systemMusic[SystemMusicType.Attract];
                 oldLocalPath = systemMusic.AudioAttractPath;
             }
             else if (button == ButtonAudioSelectPath)
             {
-                oldAbsolutePath = systemMusic.AbsoluteAudioSelectPath;
+                oldAbsolutePath = systemMusic[SystemMusicType.Select];
                 oldLocalPath = systemMusic.AudioSelectPath;
             }
             else if (button == ButtonAudioResultPath)
             {
-                oldAbsolutePath = systemMusic.AbsoluteAudioResultPath;
+                oldAbsolutePath = systemMusic[SystemMusicType.Result];
                 oldLocalPath = systemMusic.AudioResultPath;
             }
             else if (button == ButtonAudioStageUpSelectPath)
             {
-                oldAbsolutePath = systemMusic.AbsoluteAudioStageUpSelectPath;
+                oldAbsolutePath = systemMusic[SystemMusicType.StageUpSelect];
                 oldLocalPath = systemMusic.AudioStageUpSelectPath;
             }
             else if (button == ButtonAudioStageUpSecretPath)
             {
-                oldAbsolutePath = systemMusic.AbsoluteAudioStageUpSecretPath;
+                oldAbsolutePath = systemMusic[SystemMusicType.StageUpSecret];
                 oldLocalPath = systemMusic.AudioStageUpSecretPath;
+            }
+            else if (button == ButtonAudioMyRoomPath)
+            {
+                oldAbsolutePath = systemMusic[SystemMusicType.MyRoom];
+                oldLocalPath = systemMusic.AudioMyRoomPath;
             }
             else if (button == ButtonAudioSeeYouPath)
             {
-                oldAbsolutePath = systemMusic.AbsoluteAudioSeeYouPath;
+                oldAbsolutePath = systemMusic[SystemMusicType.SeeYou];
                 oldLocalPath = systemMusic.AudioSeeYouPath;
             }
             
@@ -195,6 +204,7 @@ public partial class SystemMusicEditorView : UserControl
             else if (button == ButtonAudioResultPath)        { action = value => { systemMusic.AudioResultPath = value; }; }
             else if (button == ButtonAudioStageUpSelectPath) { action = value => { systemMusic.AudioStageUpSelectPath = value; }; }
             else if (button == ButtonAudioStageUpSecretPath) { action = value => { systemMusic.AudioStageUpSecretPath = value; }; }
+            else if (button == ButtonAudioMyRoomPath)        { action = value => { systemMusic.AudioMyRoomPath = value; }; }
             else if (button == ButtonAudioSeeYouPath)        { action = value => { systemMusic.AudioSeeYouPath = value; }; }
             
             if (action == null) return;

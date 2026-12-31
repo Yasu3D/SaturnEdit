@@ -15,7 +15,7 @@
                 <TextBlock Text="{DynamicResource CosmeticEditor.Navigator.Header.Metadata}" />
             </Expander.Header>
 
-            <Grid RowDefinitions="40,50,40,50,40,50,40,40,40,50,40,40,10,40"
+            <Grid RowDefinitions="40,40,40,40,40,40,40,40,40,40,40,40,10,40"
                   ColumnDefinitions="200,20,*,50"
                   Margin="15">
                 <Rectangle Grid.Row="0"
@@ -39,12 +39,12 @@
                            Grid.Column="0"
                            VerticalAlignment="Center"
                            Text="{DynamicResource CosmeticEditor.Property.AudioArtist}"
-                           Margin="0,0,0,10" />
+                            />
                 <TextBox Grid.Row="1"
                          Grid.Column="2"
                          Name="TextBoxAudioArtist"
                          Height="18"
-                         Margin="0,0,0,10"
+                         
                          LostFocus="TextBoxAudioArtist_OnLostFocus" />
 
                 <TextBlock Grid.Row="2"
@@ -61,12 +61,12 @@
                            Grid.Column="0"
                            VerticalAlignment="Center"
                            Text="{DynamicResource CosmeticEditor.Navigator.Property.Height}"
-                           Margin="0,0,0,10" />
+                            />
                 <TextBox Grid.Row="3"
                          Grid.Column="2"
                          Name="TextBoxHeight"
                          Height="18"
-                         Margin="0,0,0,10"
+                         
                          LostFocus="TextBoxHeight_OnLostFocus" />
 
                 <TextBlock Grid.Row="4"
@@ -83,12 +83,12 @@
                            Grid.Column="0"
                            VerticalAlignment="Center"
                            Text="{DynamicResource CosmeticEditor.Navigator.Property.OffsetY}"
-                           Margin="0,0,0,10" />
+                            />
                 <TextBox Grid.Row="5"
                          Grid.Column="2"
                          Name="TextBoxOffsetY"
                          Height="18"
-                         Margin="0,0,0,10"
+                         
                          LostFocus="TextBoxOffsetY_OnLostFocus" />
 
                 <TextBlock Grid.Row="6"
@@ -125,12 +125,12 @@
                            Grid.Column="0"
                            VerticalAlignment="Center"
                            Text="{DynamicResource CosmeticEditor.Navigator.Property.FaceMarginRight}"
-                           Margin="0,0,0,10" />
+                            />
                 <TextBox Grid.Row="9"
                          Grid.Column="2"
                          Name="TextBoxFaceMarginRight"
                          Height="18"
-                         Margin="0,0,0,10"
+                         
                          LostFocus="TextBoxFaceMarginRight_OnLostFocus" />
 
                 <TextBlock Grid.Row="10"
@@ -178,7 +178,7 @@
                 <TextBlock Text="{DynamicResource CosmeticEditor.Navigator.Header.Textures}" />
             </Expander.Header>
 
-            <Grid RowDefinitions="40,50,40,40,50,40,40,50,40,40,50,40,40,50,40,40,50,40,40,50,40,40,50,40,40,50,40,40,50,40,40,40,40,40,40,40,40,40,40"
+            <Grid RowDefinitions="40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40"
                   ColumnDefinitions="200,20,*,50"
                   Margin="15">
                 <Rectangle Grid.Row="0"
@@ -229,19 +229,19 @@
                            Grid.Column="0"
                            VerticalAlignment="Center"
                            Text="{DynamicResource CosmeticEditor.Navigator.Property.Texture.Base}"
-                           Margin="0,0,0,10" />
+                            />
                 <TextBox Grid.Row="1"
                          Grid.Column="2"
                          Name="TextBoxTextureBodyPath"
                          Height="18"
-                         Margin="0,0,0,10"
+                         
                          LostFocus="TextBoxTexturePath_OnLostFocus" />
                 <Button Grid.Row="1"
                         Grid.Column="3"
                         Name="ButtonTextureBodyPath"
                         Classes="Themed Square Outlined"
                         HorizontalAlignment="Left"
-                        Margin="5,0,0,10"
+                        Margin="5,0,0,0"
                         Click="ButtonPickTextureFile_OnClick">
                     <ToolTip.Tip>
                         <TextBlock Text="{DynamicResource Generic.PickFile}" />
@@ -252,7 +252,7 @@
                                  Grid.Column="0"
                                  Name="IconFileNotFoundWarningBodyPath"
                                  HorizontalAlignment="Right"
-                                 Margin="0,0,10,10"
+                                 Margin="0,0,10,0"
                                  Icon="Warning"
                                  Foreground="{DynamicResource ForegroundWarning}">
                     <ToolTip.Tip>
@@ -342,19 +342,19 @@
                            Grid.Column="0"
                            VerticalAlignment="Center"
                            Text="{DynamicResource CosmeticEditor.Navigator.Property.Texture.Expression.Neutral.C}"
-                           Margin="0,0,0,10" />
+                            />
                 <TextBox Grid.Row="4"
                          Grid.Column="2"
                          Name="TextBoxTextureFaceNeutralCPath"
                          Height="18"
-                         Margin="0,0,0,10"
+                         
                          LostFocus="TextBoxTexturePath_OnLostFocus" />
                 <Button Grid.Row="4"
                         Grid.Column="3"
                         Name="ButtonTextureFaceNeutralCPath"
                         Classes="Themed Square Outlined"
                         HorizontalAlignment="Left"
-                        Margin="5,0,0,10"
+                        Margin="5,0,0,0"
                         Click="ButtonPickTextureFile_OnClick">
                     <ToolTip.Tip>
                         <TextBlock Text="{DynamicResource Generic.PickFile}" />
@@ -365,7 +365,7 @@
                                  Grid.Column="0"
                                  Name="IconFileNotFoundWarningFaceNeutralCPath"
                                  HorizontalAlignment="Right"
-                                 Margin="0,0,10,10"
+                                 Margin="0,0,10,0"
                                  Icon="Warning"
                                  Foreground="{DynamicResource ForegroundWarning}">
                     <ToolTip.Tip>
@@ -455,19 +455,19 @@
                            Grid.Column="0"
                            VerticalAlignment="Center"
                            Text="{DynamicResource CosmeticEditor.Navigator.Property.Texture.Expression.Amazed.C}"
-                           Margin="0,0,0,10" />
+                            />
                 <TextBox Grid.Row="7"
                          Grid.Column="2"
                          Name="TextBoxTextureFaceAmazedCPath"
                          Height="18"
-                         Margin="0,0,0,10"
+                         
                          LostFocus="TextBoxTexturePath_OnLostFocus" />
                 <Button Grid.Row="7"
                         Grid.Column="3"
                         Name="ButtonTextureFaceAmazedCPath"
                         Classes="Themed Square Outlined"
                         HorizontalAlignment="Left"
-                        Margin="5,0,0,10"
+                        Margin="5,0,0,0"
                         Click="ButtonPickTextureFile_OnClick">
                     <ToolTip.Tip>
                         <TextBlock Text="{DynamicResource Generic.PickFile}" />
@@ -478,7 +478,7 @@
                                  Grid.Column="0"
                                  Name="IconFileNotFoundWarningFaceAmazedCPath"
                                  HorizontalAlignment="Right"
-                                 Margin="0,0,10,10"
+                                 Margin="0,0,10,0"
                                  Icon="Warning"
                                  Foreground="{DynamicResource ForegroundWarning}">
                     <ToolTip.Tip>
@@ -568,19 +568,19 @@
                            Grid.Column="0"
                            VerticalAlignment="Center"
                            Text="{DynamicResource CosmeticEditor.Navigator.Property.Texture.Expression.Troubled.C}"
-                           Margin="0,0,0,10" />
+                            />
                 <TextBox Grid.Row="10"
                          Grid.Column="2"
                          Name="TextBoxTextureFaceTroubledCPath"
                          Height="18"
-                         Margin="0,0,0,10"
+                         
                          LostFocus="TextBoxTexturePath_OnLostFocus" />
                 <Button Grid.Row="10"
                         Grid.Column="3"
                         Name="ButtonTextureFaceTroubledCPath"
                         Classes="Themed Square Outlined"
                         HorizontalAlignment="Left"
-                        Margin="5,0,0,10"
+                        Margin="5,0,0,0"
                         Click="ButtonPickTextureFile_OnClick">
                     <ToolTip.Tip>
                         <TextBlock Text="{DynamicResource Generic.PickFile}" />
@@ -591,7 +591,7 @@
                                  Grid.Column="0"
                                  Name="IconFileNotFoundWarningFaceTroubledCPath"
                                  HorizontalAlignment="Right"
-                                 Margin="0,0,10,10"
+                                 Margin="0,0,10,0"
                                  Icon="Warning"
                                  Foreground="{DynamicResource ForegroundWarning}">
                     <ToolTip.Tip>
@@ -681,19 +681,19 @@
                            Grid.Column="0"
                            VerticalAlignment="Center"
                            Text="{DynamicResource CosmeticEditor.Navigator.Property.Texture.Expression.Surprised.C}"
-                           Margin="0,0,0,10" />
+                            />
                 <TextBox Grid.Row="13"
                          Grid.Column="2"
                          Name="TextBoxTextureFaceSurprisedCPath"
                          Height="18"
-                         Margin="0,0,0,10"
+                         
                          LostFocus="TextBoxTexturePath_OnLostFocus" />
                 <Button Grid.Row="13"
                         Grid.Column="3"
                         Name="ButtonTextureFaceSurprisedCPath"
                         Classes="Themed Square Outlined"
                         HorizontalAlignment="Left"
-                        Margin="5,0,0,10"
+                        Margin="5,0,0,0"
                         Click="ButtonPickTextureFile_OnClick">
                     <ToolTip.Tip>
                         <TextBlock Text="{DynamicResource Generic.PickFile}" />
@@ -704,7 +704,7 @@
                                  Grid.Column="0"
                                  Name="IconFileNotFoundWarningFaceSurprisedCPath"
                                  HorizontalAlignment="Right"
-                                 Margin="0,0,10,10"
+                                 Margin="0,0,10,0"
                                  Icon="Warning"
                                  Foreground="{DynamicResource ForegroundWarning}">
                     <ToolTip.Tip>
@@ -794,19 +794,19 @@
                            Grid.Column="0"
                            VerticalAlignment="Center"
                            Text="{DynamicResource CosmeticEditor.Navigator.Property.Texture.Expression.Startled.C}"
-                           Margin="0,0,0,10" />
+                            />
                 <TextBox Grid.Row="16"
                          Grid.Column="2"
                          Name="TextBoxTextureFaceStartledCPath"
                          Height="18"
-                         Margin="0,0,0,10"
+                         
                          LostFocus="TextBoxTexturePath_OnLostFocus" />
                 <Button Grid.Row="16"
                         Grid.Column="3"
                         Name="ButtonTextureFaceStartledCPath"
                         Classes="Themed Square Outlined"
                         HorizontalAlignment="Left"
-                        Margin="5,0,0,10"
+                        Margin="5,0,0,0"
                         Click="ButtonPickTextureFile_OnClick">
                     <ToolTip.Tip>
                         <TextBlock Text="{DynamicResource Generic.PickFile}" />
@@ -817,7 +817,7 @@
                                  Grid.Column="0"
                                  Name="IconFileNotFoundWarningFaceStartledCPath"
                                  HorizontalAlignment="Right"
-                                 Margin="0,0,10,10"
+                                 Margin="0,0,10,0"
                                  Icon="Warning"
                                  Foreground="{DynamicResource ForegroundWarning}">
                     <ToolTip.Tip>
@@ -907,19 +907,19 @@
                            Grid.Column="0"
                            VerticalAlignment="Center"
                            Text="{DynamicResource CosmeticEditor.Navigator.Property.Texture.Expression.Angry.C}"
-                           Margin="0,0,0,10" />
+                            />
                 <TextBox Grid.Row="19"
                          Grid.Column="2"
                          Name="TextBoxTextureFaceAngryCPath"
                          Height="18"
-                         Margin="0,0,0,10"
+                         
                          LostFocus="TextBoxTexturePath_OnLostFocus" />
                 <Button Grid.Row="19"
                         Grid.Column="3"
                         Name="ButtonTextureFaceAngryCPath"
                         Classes="Themed Square Outlined"
                         HorizontalAlignment="Left"
-                        Margin="5,0,0,10"
+                        Margin="5,0,0,0"
                         Click="ButtonPickTextureFile_OnClick">
                     <ToolTip.Tip>
                         <TextBlock Text="{DynamicResource Generic.PickFile}" />
@@ -930,7 +930,7 @@
                                  Grid.Column="0"
                                  Name="IconFileNotFoundWarningFaceAngryCPath"
                                  HorizontalAlignment="Right"
-                                 Margin="0,0,10,10"
+                                 Margin="0,0,10,0"
                                  Icon="Warning"
                                  Foreground="{DynamicResource ForegroundWarning}">
                     <ToolTip.Tip>
@@ -1020,19 +1020,19 @@
                            Grid.Column="0"
                            VerticalAlignment="Center"
                            Text="{DynamicResource CosmeticEditor.Navigator.Property.Texture.Expression.Laughing.C}"
-                           Margin="0,0,0,10" />
+                            />
                 <TextBox Grid.Row="22"
                          Grid.Column="2"
                          Name="TextBoxTextureFaceLaughingCPath"
                          Height="18"
-                         Margin="0,0,0,10"
+                         
                          LostFocus="TextBoxTexturePath_OnLostFocus" />
                 <Button Grid.Row="22"
                         Grid.Column="3"
                         Name="ButtonTextureFaceLaughingCPath"
                         Classes="Themed Square Outlined"
                         HorizontalAlignment="Left"
-                        Margin="5,0,0,10"
+                        Margin="5,0,0,0"
                         Click="ButtonPickTextureFile_OnClick">
                     <ToolTip.Tip>
                         <TextBlock Text="{DynamicResource Generic.PickFile}" />
@@ -1043,7 +1043,7 @@
                                  Grid.Column="0"
                                  Name="IconFileNotFoundWarningFaceLaughingCPath"
                                  HorizontalAlignment="Right"
-                                 Margin="0,0,10,10"
+                                 Margin="0,0,10,0"
                                  Icon="Warning"
                                  Foreground="{DynamicResource ForegroundWarning}">
                     <ToolTip.Tip>
@@ -1133,19 +1133,19 @@
                            Grid.Column="0"
                            VerticalAlignment="Center"
                            Text="{DynamicResource CosmeticEditor.Navigator.Property.Texture.Expression.Smiling.C}"
-                           Margin="0,0,0,10" />
+                            />
                 <TextBox Grid.Row="25"
                          Grid.Column="2"
                          Name="TextBoxTextureFaceSmilingCPath"
                          Height="18"
-                         Margin="0,0,0,10"
+                         
                          LostFocus="TextBoxTexturePath_OnLostFocus" />
                 <Button Grid.Row="25"
                         Grid.Column="3"
                         Name="ButtonTextureFaceSmilingCPath"
                         Classes="Themed Square Outlined"
                         HorizontalAlignment="Left"
-                        Margin="5,0,0,10"
+                        Margin="5,0,0,0"
                         Click="ButtonPickTextureFile_OnClick">
                     <ToolTip.Tip>
                         <TextBlock Text="{DynamicResource Generic.PickFile}" />
@@ -1156,7 +1156,7 @@
                                  Grid.Column="0"
                                  Name="IconFileNotFoundWarningFaceSmilingCPath"
                                  HorizontalAlignment="Right"
-                                 Margin="0,0,10,10"
+                                 Margin="0,0,10,0"
                                  Icon="Warning"
                                  Foreground="{DynamicResource ForegroundWarning}">
                     <ToolTip.Tip>
@@ -1246,19 +1246,19 @@
                            Grid.Column="0"
                            VerticalAlignment="Center"
                            Text="{DynamicResource CosmeticEditor.Navigator.Property.Texture.Expression.Grinning.C}" 
-                           Margin="0,0,0,10"/>
+                           />
                 <TextBox Grid.Row="28"
                          Grid.Column="2"
                          Name="TextBoxTextureFaceGrinningCPath"
                          Height="18"
                          LostFocus="TextBoxTexturePath_OnLostFocus"
-                         Margin="0,0,0,10"/>
+                         />
                 <Button Grid.Row="28"
                         Grid.Column="3"
                         Name="ButtonTextureFaceGrinningCPath"
                         Classes="Themed Square Outlined"
                         HorizontalAlignment="Left"
-                        Margin="5,0,0,10"
+                        Margin="5,0,0,0"
                         Click="ButtonPickTextureFile_OnClick">
                     <ToolTip.Tip>
                         <TextBlock Text="{DynamicResource Generic.PickFile}" />
@@ -1269,7 +1269,7 @@
                                  Grid.Column="0"
                                  Name="IconFileNotFoundWarningFaceGrinningCPath"
                                  HorizontalAlignment="Right"
-                                 Margin="0,0,10,10"
+                                 Margin="0,0,10,0"
                                  Icon="Warning"
                                  Foreground="{DynamicResource ForegroundWarning}">
                     <ToolTip.Tip>
@@ -1359,19 +1359,19 @@
                            Grid.Column="0"
                            VerticalAlignment="Center"
                            Text="{DynamicResource CosmeticEditor.Navigator.Property.Texture.SeeYouStandardBad}"
-                           Margin="0,0,0,10" />
+                            />
                 <TextBox Grid.Row="31"
                          Grid.Column="2"
                          Name="TextBoxTextureSeeYouStandardBadPath"
                          Height="18"
-                         Margin="0,0,0,10"
+                         
                          LostFocus="TextBoxTexturePath_OnLostFocus" />
                 <Button Grid.Row="31"
                         Grid.Column="3"
                         Name="ButtonTextureSeeYouStandardBadPath"
                         Classes="Themed Square Outlined"
                         HorizontalAlignment="Left"
-                        Margin="5,0,0,10"
+                        Margin="5,0,0,0"
                         Click="ButtonPickTextureFile_OnClick">
                     <ToolTip.Tip>
                         <TextBlock Text="{DynamicResource Generic.PickFile}" />
@@ -1382,7 +1382,7 @@
                                  Grid.Column="0"
                                  Name="IconFileNotFoundWarningSeeYouStandardBadPath"
                                  HorizontalAlignment="Right"
-                                 Margin="0,0,10,10"
+                                 Margin="0,0,10,0"
                                  Icon="Warning"
                                  Foreground="{DynamicResource ForegroundWarning}">
                     <ToolTip.Tip>
@@ -1398,30 +1398,30 @@
                            Grid.Column="0"
                            VerticalAlignment="Center"
                            Text="{DynamicResource CosmeticEditor.Navigator.Property.Texture.SeeYouStageUpClear}"
-                           Margin="0,0,0,10" />
-                <TextBox Grid.Row="31"
+                            />
+                <TextBox Grid.Row="32"
                          Grid.Column="2"
                          Name="TextBoxTextureSeeYouStageUpClearPath"
                          Height="18"
-                         Margin="0,0,0,10"
+                         
                          LostFocus="TextBoxTexturePath_OnLostFocus" />
-                <Button Grid.Row="31"
+                <Button Grid.Row="32"
                         Grid.Column="3"
                         Name="ButtonTextureSeeYouStageUpClearPath"
                         Classes="Themed Square Outlined"
                         HorizontalAlignment="Left"
-                        Margin="5,0,0,10"
+                        Margin="5,0,0,0"
                         Click="ButtonPickTextureFile_OnClick">
                     <ToolTip.Tip>
                         <TextBlock Text="{DynamicResource Generic.PickFile}" />
                     </ToolTip.Tip>
                     <icon:FluentIcon Icon="FolderOpen" />
                 </Button>
-                <icon:FluentIcon Grid.Row="31"
+                <icon:FluentIcon Grid.Row="32"
                                  Grid.Column="0"
                                  Name="IconFileNotFoundWarningSeeYouStageUpClearPath"
                                  HorizontalAlignment="Right"
-                                 Margin="0,0,10,10"
+                                 Margin="0,0,10,0"
                                  Icon="Warning"
                                  Foreground="{DynamicResource ForegroundWarning}">
                     <ToolTip.Tip>
@@ -1437,30 +1437,30 @@
                            Grid.Column="0"
                            VerticalAlignment="Center"
                            Text="{DynamicResource CosmeticEditor.Navigator.Property.Texture.SeeYouStageUpFailed}"
-                           Margin="0,0,0,10" />
-                <TextBox Grid.Row="31"
+                            />
+                <TextBox Grid.Row="33"
                          Grid.Column="2"
                          Name="TextBoxTextureSeeYouStageUpFailedPath"
                          Height="18"
-                         Margin="0,0,0,10"
+                         
                          LostFocus="TextBoxTexturePath_OnLostFocus" />
-                <Button Grid.Row="31"
+                <Button Grid.Row="33"
                         Grid.Column="3"
                         Name="ButtonTextureSeeYouStageUpFailedPath"
                         Classes="Themed Square Outlined"
                         HorizontalAlignment="Left"
-                        Margin="5,0,0,10"
+                        Margin="5,0,0,0"
                         Click="ButtonPickTextureFile_OnClick">
                     <ToolTip.Tip>
                         <TextBlock Text="{DynamicResource Generic.PickFile}" />
                     </ToolTip.Tip>
                     <icon:FluentIcon Icon="FolderOpen" />
                 </Button>
-                <icon:FluentIcon Grid.Row="31"
+                <icon:FluentIcon Grid.Row="33"
                                  Grid.Column="0"
                                  Name="IconFileNotFoundWarningSeeYouStageUpFailedPath"
                                  HorizontalAlignment="Right"
-                                 Margin="0,0,10,10"
+                                 Margin="0,0,10,0"
                                  Icon="Warning"
                                  Foreground="{DynamicResource ForegroundWarning}">
                     <ToolTip.Tip>
@@ -1476,12 +1476,12 @@
                            Grid.Column="0"
                            VerticalAlignment="Center"
                            Text="{DynamicResource CosmeticEditor.Navigator.Property.Texture.LedSeeYouStandardGood}" />
-                <TextBox Grid.Row="29"
+                <TextBox Grid.Row="34"
                          Grid.Column="2"
                          Name="TextBoxTextureLedSeeYouStandardGoodPath"
                          Height="18"
                          LostFocus="TextBoxTexturePath_OnLostFocus" />
-                <Button Grid.Row="29"
+                <Button Grid.Row="34"
                         Grid.Column="3"
                         Name="ButtonTextureLedSeeYouStandardGoodPath"
                         Classes="Themed Square Outlined"
@@ -1493,7 +1493,7 @@
                     </ToolTip.Tip>
                     <icon:FluentIcon Icon="FolderOpen" />
                 </Button>
-                <icon:FluentIcon Grid.Row="29"
+                <icon:FluentIcon Grid.Row="34"
                                  Grid.Column="0"
                                  Name="IconFileNotFoundWarningLedSeeYouStandardGoodPath"
                                  HorizontalAlignment="Right"
@@ -1513,12 +1513,12 @@
                            Grid.Column="0"
                            VerticalAlignment="Center"
                            Text="{DynamicResource CosmeticEditor.Navigator.Property.Texture.LedSeeYouStandardNeutral}" />
-                <TextBox Grid.Row="30"
+                <TextBox Grid.Row="35"
                          Grid.Column="2"
                          Name="TextBoxTextureLedSeeYouStandardNeutralPath"
                          Height="18"
                          LostFocus="TextBoxTexturePath_OnLostFocus" />
-                <Button Grid.Row="30"
+                <Button Grid.Row="35"
                         Grid.Column="3"
                         Name="ButtonTextureLedSeeYouStandardNeutralPath"
                         Classes="Themed Square Outlined"
@@ -1530,7 +1530,7 @@
                     </ToolTip.Tip>
                     <icon:FluentIcon Icon="FolderOpen" />
                 </Button>
-                <icon:FluentIcon Grid.Row="30"
+                <icon:FluentIcon Grid.Row="35"
                                  Grid.Column="0"
                                  Name="IconFileNotFoundWarningLedSeeYouStandardNeutralPath"
                                  HorizontalAlignment="Right"
@@ -1550,30 +1550,30 @@
                            Grid.Column="0"
                            VerticalAlignment="Center"
                            Text="{DynamicResource CosmeticEditor.Navigator.Property.Texture.LedSeeYouStandardBad}"
-                           Margin="0,0,0,10" />
-                <TextBox Grid.Row="31"
+                            />
+                <TextBox Grid.Row="36"
                          Grid.Column="2"
                          Name="TextBoxTextureLedSeeYouStandardBadPath"
                          Height="18"
-                         Margin="0,0,0,10"
+                         
                          LostFocus="TextBoxTexturePath_OnLostFocus" />
-                <Button Grid.Row="31"
+                <Button Grid.Row="36"
                         Grid.Column="3"
                         Name="ButtonTextureLedSeeYouStandardBadPath"
                         Classes="Themed Square Outlined"
                         HorizontalAlignment="Left"
-                        Margin="5,0,0,10"
+                        Margin="5,0,0,0"
                         Click="ButtonPickTextureFile_OnClick">
                     <ToolTip.Tip>
                         <TextBlock Text="{DynamicResource Generic.PickFile}" />
                     </ToolTip.Tip>
                     <icon:FluentIcon Icon="FolderOpen" />
                 </Button>
-                <icon:FluentIcon Grid.Row="31"
+                <icon:FluentIcon Grid.Row="36"
                                  Grid.Column="0"
                                  Name="IconFileNotFoundWarningLedSeeYouStandardBadPath"
                                  HorizontalAlignment="Right"
-                                 Margin="0,0,10,10"
+                                 Margin="0,0,10,0"
                                  Icon="Warning"
                                  Foreground="{DynamicResource ForegroundWarning}">
                     <ToolTip.Tip>
@@ -1589,30 +1589,30 @@
                            Grid.Column="0"
                            VerticalAlignment="Center"
                            Text="{DynamicResource CosmeticEditor.Navigator.Property.Texture.LedSeeYouStageUpClear}"
-                           Margin="0,0,0,10" />
-                <TextBox Grid.Row="31"
+                            />
+                <TextBox Grid.Row="37"
                          Grid.Column="2"
                          Name="TextBoxTextureLedSeeYouStageUpClearPath"
                          Height="18"
-                         Margin="0,0,0,10"
+                         
                          LostFocus="TextBoxTexturePath_OnLostFocus" />
-                <Button Grid.Row="31"
+                <Button Grid.Row="37"
                         Grid.Column="3"
                         Name="ButtonTextureLedSeeYouStageUpClearPath"
                         Classes="Themed Square Outlined"
                         HorizontalAlignment="Left"
-                        Margin="5,0,0,10"
+                        Margin="5,0,0,0"
                         Click="ButtonPickTextureFile_OnClick">
                     <ToolTip.Tip>
                         <TextBlock Text="{DynamicResource Generic.PickFile}" />
                     </ToolTip.Tip>
                     <icon:FluentIcon Icon="FolderOpen" />
                 </Button>
-                <icon:FluentIcon Grid.Row="31"
+                <icon:FluentIcon Grid.Row="37"
                                  Grid.Column="0"
                                  Name="IconFileNotFoundWarningLedSeeYouStageUpClearPath"
                                  HorizontalAlignment="Right"
-                                 Margin="0,0,10,10"
+                                 Margin="0,0,10,0"
                                  Icon="Warning"
                                  Foreground="{DynamicResource ForegroundWarning}">
                     <ToolTip.Tip>
@@ -1628,30 +1628,30 @@
                            Grid.Column="0"
                            VerticalAlignment="Center"
                            Text="{DynamicResource CosmeticEditor.Navigator.Property.Texture.LedSeeYouStageUpFailed}"
-                           Margin="0,0,0,10" />
-                <TextBox Grid.Row="31"
+                            />
+                <TextBox Grid.Row="38"
                          Grid.Column="2"
                          Name="TextBoxTextureLedSeeYouStageUpFailedPath"
                          Height="18"
-                         Margin="0,0,0,10"
+                         
                          LostFocus="TextBoxTexturePath_OnLostFocus" />
-                <Button Grid.Row="31"
+                <Button Grid.Row="38"
                         Grid.Column="3"
                         Name="ButtonTextureLedSeeYouStageUpFailedPath"
                         Classes="Themed Square Outlined"
                         HorizontalAlignment="Left"
-                        Margin="5,0,0,10"
+                        Margin="5,0,0,0"
                         Click="ButtonPickTextureFile_OnClick">
                     <ToolTip.Tip>
                         <TextBlock Text="{DynamicResource Generic.PickFile}" />
                     </ToolTip.Tip>
                     <icon:FluentIcon Icon="FolderOpen" />
                 </Button>
-                <icon:FluentIcon Grid.Row="31"
+                <icon:FluentIcon Grid.Row="38"
                                  Grid.Column="0"
                                  Name="IconFileNotFoundWarningLedSeeYouStageUpFailedPath"
                                  HorizontalAlignment="Right"
-                                 Margin="0,0,10,10"
+                                 Margin="0,0,10,0"
                                  Icon="Warning"
                                  Foreground="{DynamicResource ForegroundWarning}">
                     <ToolTip.Tip>

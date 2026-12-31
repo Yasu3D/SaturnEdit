@@ -368,8 +368,8 @@ public partial class StageEditorView : UserControl
                 _ => 0,
             };
             
-            bool iconExists = !File.Exists(StageSystem.StageUpStage.AbsoluteIconImagePath);
-            IconIconFileNotFoundWarning.IsVisible = StageSystem.StageUpStage.AbsoluteIconImagePath != "" && iconExists;
+            bool iconExists = File.Exists(StageSystem.StageUpStage.AbsoluteIconImagePath);
+            IconIconFileNotFoundWarning.IsVisible = StageSystem.StageUpStage.AbsoluteIconImagePath != "" && !iconExists;
             IconEmblemBlueFileNotFoundWarning.IsVisible = StageSystem.StageUpStage.AbsoluteEmblemBlueImagePath != "" && !File.Exists(StageSystem.StageUpStage.AbsoluteEmblemBlueImagePath);
             IconEmblemSilverFileNotFoundWarning.IsVisible = StageSystem.StageUpStage.AbsoluteEmblemSilverImagePath != "" && !File.Exists(StageSystem.StageUpStage.AbsoluteEmblemSilverImagePath);
             IconEmblemGoldFileNotFoundWarning.IsVisible = StageSystem.StageUpStage.AbsoluteEmblemGoldImagePath != "" && !File.Exists(StageSystem.StageUpStage.AbsoluteEmblemGoldImagePath);

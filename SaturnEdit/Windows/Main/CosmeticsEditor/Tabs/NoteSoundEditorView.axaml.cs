@@ -43,12 +43,13 @@ public partial class NoteSoundEditorView : UserControl
             TextBoxAudioSnapGoodPath.Text = noteSound.AudioSnapGoodPath;
             TextBoxAudioHoldMarvelousPath.Text = noteSound.AudioHoldMarvelousPath;
             TextBoxAudioHoldGoodPath.Text = noteSound.AudioHoldGoodPath;
-            TextBoxAudioHoldPath.Text = noteSound.AudioHoldPath;
-            TextBoxAudioReHoldPath.Text = noteSound.AudioReHoldPath;
+            TextBoxAudioHoldSurfaceMarvelousPath.Text = noteSound.AudioHoldSurfaceMarvelousPath;
+            TextBoxAudioHoldSurfaceGoodPath.Text = noteSound.AudioHoldSurfaceGoodPath;
             TextBoxAudioChainPath.Text = noteSound.AudioChainPath;
             TextBoxAudioBonusMarvelousPath.Text = noteSound.AudioBonusMarvelousPath;
             TextBoxAudioBonusGreatPath.Text = noteSound.AudioBonusGreatPath;
             TextBoxAudioRPath.Text = noteSound.AudioRPath;
+            TextBoxAudioDamagePath.Text = noteSound.AudioDamagePath;
             
             IconFileNotFoundWarningAudioClick.IsVisible = noteSound.AudioClickPath != "" && !File.Exists(noteSound.AbsoluteAudioClickPath);
             IconFileNotFoundWarningAudioGuide.IsVisible = noteSound.AudioGuidePath != "" && !File.Exists(noteSound.AbsoluteAudioGuidePath);
@@ -60,17 +61,18 @@ public partial class NoteSoundEditorView : UserControl
             IconFileNotFoundWarningAudioSnapGood.IsVisible = noteSound.AudioSnapGoodPath != "" && !File.Exists(noteSound.AbsoluteAudioSnapGoodPath);
             IconFileNotFoundWarningAudioHoldMarvelous.IsVisible = noteSound.AudioHoldMarvelousPath != "" && !File.Exists(noteSound.AbsoluteAudioHoldMarvelousPath);
             IconFileNotFoundWarningAudioHoldGood.IsVisible = noteSound.AudioHoldGoodPath != "" && !File.Exists(noteSound.AbsoluteAudioHoldGoodPath);
-            IconFileNotFoundWarningAudioHold.IsVisible = noteSound.AudioHoldPath != "" && !File.Exists(noteSound.AbsoluteAudioHoldPath);
-            IconFileNotFoundWarningAudioReHold.IsVisible = noteSound.AudioReHoldPath != "" && !File.Exists(noteSound.AbsoluteAudioReHoldPath);
+            IconFileNotFoundWarningAudioHold.IsVisible = noteSound.AudioHoldSurfaceMarvelousPath != "" && !File.Exists(noteSound.AbsoluteAudioHoldSurfaceMarvelousPath);
+            IconFileNotFoundWarningAudioHoldSurfaceGood.IsVisible = noteSound.AudioHoldSurfaceGoodPath != "" && !File.Exists(noteSound.AbsoluteAudioHoldSurfaceGoodPath);
             IconFileNotFoundWarningAudioChain.IsVisible = noteSound.AudioChainPath != "" && !File.Exists(noteSound.AbsoluteAudioChainPath);
             IconFileNotFoundWarningAudioBonusMarvelous.IsVisible = noteSound.AudioBonusMarvelousPath != "" && !File.Exists(noteSound.AbsoluteAudioBonusMarvelousPath);
             IconFileNotFoundWarningAudioBonusGreat.IsVisible = noteSound.AudioBonusGreatPath != "" && !File.Exists(noteSound.AbsoluteAudioBonusGreatPath);
             IconFileNotFoundWarningAudioR.IsVisible = noteSound.AudioRPath != "" && !File.Exists(noteSound.AbsoluteAudioRPath);
+            IconFileNotFoundWarningAudioDamage.IsVisible = noteSound.AudioDamagePath != "" && !File.Exists(noteSound.AbsoluteAudioDamagePath);
 
-            TextBoxHoldLoopStartTime.Text   = (0.001f * noteSound.HoldLoopStartTime).ToString("0.000000", CultureInfo.InvariantCulture);
-            TextBoxHoldLoopEndTime.Text     = (0.001f * noteSound.HoldLoopEndTime).ToString("0.000000", CultureInfo.InvariantCulture);
-            TextBoxReHoldLoopStartTime.Text = (0.001f * noteSound.ReHoldLoopStartTime).ToString("0.000000", CultureInfo.InvariantCulture);
-            TextBoxReHoldLoopEndTime.Text   = (0.001f * noteSound.ReHoldLoopEndTime).ToString("0.000000", CultureInfo.InvariantCulture);
+            TextBoxHoldSurfaceMarvelousLoopStartTime.Text   = (0.001f * noteSound.HoldMarvelousLoopBeginTime).ToString("0.000000", CultureInfo.InvariantCulture);
+            TextBoxHoldSurfaceMarvelousLoopEndTime.Text     = (0.001f * noteSound.HoldMarvelousLoopEndTime).ToString("0.000000", CultureInfo.InvariantCulture);
+            TextBoxHoldSurfaceGoodLoopStartTime.Text = (0.001f * noteSound.HoldGoodLoopBeginTime).ToString("0.000000", CultureInfo.InvariantCulture);
+            TextBoxHoldSurfaceGoodLoopEndTime.Text   = (0.001f * noteSound.HoldGoodLoopEndTime).ToString("0.000000", CultureInfo.InvariantCulture);
             
             blockEvents = false;
         });
@@ -118,22 +120,23 @@ public partial class NoteSoundEditorView : UserControl
         if (CosmeticSystem.CosmeticItem is not NoteSound noteSound) return;
         
         string oldValue = "";
-        if      (textBox == TextBoxAudioTouchMarvelousPath) { oldValue = noteSound.AudioTouchMarvelousPath; }
-        else if (textBox == TextBoxAudioClickPath)          { oldValue = noteSound.AudioClickPath; }
-        else if (textBox == TextBoxAudioGuidePath)          { oldValue = noteSound.AudioGuidePath; }
-        else if (textBox == TextBoxAudioTouchGoodPath)      { oldValue = noteSound.AudioTouchGoodPath; }
-        else if (textBox == TextBoxAudioSlideMarvelousPath) { oldValue = noteSound.AudioSlideMarvelousPath; }
-        else if (textBox == TextBoxAudioSlideGoodPath)      { oldValue = noteSound.AudioSlideGoodPath; }
-        else if (textBox == TextBoxAudioSnapMarvelousPath)  { oldValue = noteSound.AudioSnapMarvelousPath; }
-        else if (textBox == TextBoxAudioSnapGoodPath)       { oldValue = noteSound.AudioSnapGoodPath; }
-        else if (textBox == TextBoxAudioHoldMarvelousPath)  { oldValue = noteSound.AudioHoldMarvelousPath; }
-        else if (textBox == TextBoxAudioHoldGoodPath)       { oldValue = noteSound.AudioHoldGoodPath; }
-        else if (textBox == TextBoxAudioHoldPath)           { oldValue = noteSound.AudioHoldPath; }
-        else if (textBox == TextBoxAudioReHoldPath)         { oldValue = noteSound.AudioReHoldPath; }
-        else if (textBox == TextBoxAudioChainPath)          { oldValue = noteSound.AudioChainPath; }
-        else if (textBox == TextBoxAudioBonusMarvelousPath) { oldValue = noteSound.AudioBonusMarvelousPath; }
-        else if (textBox == TextBoxAudioBonusGreatPath)     { oldValue = noteSound.AudioBonusGreatPath; }
-        else if (textBox == TextBoxAudioRPath)              { oldValue = noteSound.AudioRPath; }
+        if      (textBox == TextBoxAudioTouchMarvelousPath)       { oldValue = noteSound.AudioTouchMarvelousPath; }
+        else if (textBox == TextBoxAudioClickPath)                { oldValue = noteSound.AudioClickPath; }
+        else if (textBox == TextBoxAudioGuidePath)                { oldValue = noteSound.AudioGuidePath; }
+        else if (textBox == TextBoxAudioTouchGoodPath)            { oldValue = noteSound.AudioTouchGoodPath; }
+        else if (textBox == TextBoxAudioSlideMarvelousPath)       { oldValue = noteSound.AudioSlideMarvelousPath; }
+        else if (textBox == TextBoxAudioSlideGoodPath)            { oldValue = noteSound.AudioSlideGoodPath; }
+        else if (textBox == TextBoxAudioSnapMarvelousPath)        { oldValue = noteSound.AudioSnapMarvelousPath; }
+        else if (textBox == TextBoxAudioSnapGoodPath)             { oldValue = noteSound.AudioSnapGoodPath; }
+        else if (textBox == TextBoxAudioHoldMarvelousPath)        { oldValue = noteSound.AudioHoldMarvelousPath; }
+        else if (textBox == TextBoxAudioHoldGoodPath)             { oldValue = noteSound.AudioHoldGoodPath; }
+        else if (textBox == TextBoxAudioHoldSurfaceMarvelousPath) { oldValue = noteSound.AudioHoldSurfaceMarvelousPath; }
+        else if (textBox == TextBoxAudioHoldSurfaceGoodPath)      { oldValue = noteSound.AudioHoldSurfaceGoodPath; }
+        else if (textBox == TextBoxAudioChainPath)                { oldValue = noteSound.AudioChainPath; }
+        else if (textBox == TextBoxAudioBonusMarvelousPath)       { oldValue = noteSound.AudioBonusMarvelousPath; }
+        else if (textBox == TextBoxAudioBonusGreatPath)           { oldValue = noteSound.AudioBonusGreatPath; }
+        else if (textBox == TextBoxAudioRPath)                    { oldValue = noteSound.AudioRPath; }
+        else if (textBox == TextBoxAudioDamagePath)               { oldValue = noteSound.AudioDamagePath; }
                 
         string newValue = textBox.Text ?? "";
         if (oldValue == newValue)
@@ -144,22 +147,23 @@ public partial class NoteSoundEditorView : UserControl
         }
 
         Action<string>? action = null;
-        if      (textBox == TextBoxAudioTouchMarvelousPath) { action = value => { noteSound.AudioTouchMarvelousPath = value; }; }
-        else if (textBox == TextBoxAudioClickPath)          { action = value => { noteSound.AudioClickPath = value; }; }
-        else if (textBox == TextBoxAudioGuidePath)          { action = value => { noteSound.AudioGuidePath = value; }; }
-        else if (textBox == TextBoxAudioTouchGoodPath)      { action = value => { noteSound.AudioTouchGoodPath = value; }; }
-        else if (textBox == TextBoxAudioSlideMarvelousPath) { action = value => { noteSound.AudioSlideMarvelousPath = value; }; }
-        else if (textBox == TextBoxAudioSlideGoodPath)      { action = value => { noteSound.AudioSlideGoodPath = value; }; }
-        else if (textBox == TextBoxAudioSnapMarvelousPath)  { action = value => { noteSound.AudioSnapMarvelousPath = value; }; }
-        else if (textBox == TextBoxAudioSnapGoodPath)       { action = value => { noteSound.AudioSnapGoodPath = value; }; }
-        else if (textBox == TextBoxAudioHoldMarvelousPath)  { action = value => { noteSound.AudioHoldMarvelousPath = value; }; }
-        else if (textBox == TextBoxAudioHoldGoodPath)       { action = value => { noteSound.AudioHoldGoodPath = value; }; }
-        else if (textBox == TextBoxAudioHoldPath)           { action = value => { noteSound.AudioHoldPath = value; }; }
-        else if (textBox == TextBoxAudioReHoldPath)         { action = value => { noteSound.AudioReHoldPath = value; }; }
-        else if (textBox == TextBoxAudioChainPath)          { action = value => { noteSound.AudioChainPath = value; }; }
-        else if (textBox == TextBoxAudioBonusMarvelousPath) { action = value => { noteSound.AudioBonusMarvelousPath = value; }; }
-        else if (textBox == TextBoxAudioBonusGreatPath)     { action = value => { noteSound.AudioBonusGreatPath = value; }; }
-        else if (textBox == TextBoxAudioRPath)              { action = value => { noteSound.AudioRPath = value; }; }
+        if      (textBox == TextBoxAudioTouchMarvelousPath)       { action = value => { noteSound.AudioTouchMarvelousPath = value; }; }
+        else if (textBox == TextBoxAudioClickPath)                { action = value => { noteSound.AudioClickPath = value; }; }
+        else if (textBox == TextBoxAudioGuidePath)                { action = value => { noteSound.AudioGuidePath = value; }; }
+        else if (textBox == TextBoxAudioTouchGoodPath)            { action = value => { noteSound.AudioTouchGoodPath = value; }; }
+        else if (textBox == TextBoxAudioSlideMarvelousPath)       { action = value => { noteSound.AudioSlideMarvelousPath = value; }; }
+        else if (textBox == TextBoxAudioSlideGoodPath)            { action = value => { noteSound.AudioSlideGoodPath = value; }; }
+        else if (textBox == TextBoxAudioSnapMarvelousPath)        { action = value => { noteSound.AudioSnapMarvelousPath = value; }; }
+        else if (textBox == TextBoxAudioSnapGoodPath)             { action = value => { noteSound.AudioSnapGoodPath = value; }; }
+        else if (textBox == TextBoxAudioHoldMarvelousPath)        { action = value => { noteSound.AudioHoldMarvelousPath = value; }; }
+        else if (textBox == TextBoxAudioHoldGoodPath)             { action = value => { noteSound.AudioHoldGoodPath = value; }; }
+        else if (textBox == TextBoxAudioHoldSurfaceMarvelousPath) { action = value => { noteSound.AudioHoldSurfaceMarvelousPath = value; }; }
+        else if (textBox == TextBoxAudioHoldSurfaceGoodPath)      { action = value => { noteSound.AudioHoldSurfaceGoodPath = value; }; }
+        else if (textBox == TextBoxAudioChainPath)                { action = value => { noteSound.AudioChainPath = value; }; }
+        else if (textBox == TextBoxAudioBonusMarvelousPath)       { action = value => { noteSound.AudioBonusMarvelousPath = value; }; }
+        else if (textBox == TextBoxAudioBonusGreatPath)           { action = value => { noteSound.AudioBonusGreatPath = value; }; }
+        else if (textBox == TextBoxAudioRPath)                    { action = value => { noteSound.AudioRPath = value; }; }
+        else if (textBox == TextBoxAudioDamagePath)               { action = value => { noteSound.AudioDamagePath = value; }; }
 
         if (action == null) return;
         
@@ -229,15 +233,15 @@ public partial class NoteSoundEditorView : UserControl
                 oldAbsolutePath = noteSound.AbsoluteAudioHoldGoodPath;
                 oldLocalPath = noteSound.AudioHoldGoodPath;
             }
-            else if (button == ButtonAudioHoldPath)
+            else if (button == ButtonAudioHoldSurfaceMarvelousPath)
             {
-                oldAbsolutePath = noteSound.AbsoluteAudioHoldPath;
-                oldLocalPath = noteSound.AudioHoldPath;
+                oldAbsolutePath = noteSound.AbsoluteAudioHoldSurfaceMarvelousPath;
+                oldLocalPath = noteSound.AudioHoldSurfaceMarvelousPath;
             }
-            else if (button == ButtonAudioReHoldPath)
+            else if (button == ButtonAudioHoldSurfaceGoodPath)
             {
-                oldAbsolutePath = noteSound.AbsoluteAudioReHoldPath;
-                oldLocalPath = noteSound.AudioReHoldPath;
+                oldAbsolutePath = noteSound.AbsoluteAudioHoldSurfaceGoodPath;
+                oldLocalPath = noteSound.AudioHoldSurfaceGoodPath;
             }
             else if (button == ButtonAudioChainPath)
             {
@@ -258,6 +262,11 @@ public partial class NoteSoundEditorView : UserControl
             {
                 oldAbsolutePath = noteSound.AbsoluteAudioRPath;
                 oldLocalPath = noteSound.AudioRPath;
+            }
+            else if (button == ButtonAudioDamagePath)
+            {
+                oldAbsolutePath = noteSound.AbsoluteAudioDamagePath;
+                oldLocalPath = noteSound.AudioDamagePath;
             }
             
             if (oldAbsolutePath == null) return;
@@ -285,22 +294,23 @@ public partial class NoteSoundEditorView : UserControl
             }
             
             Action<string>? action = null;
-            if      (button == ButtonAudioTouchMarvelousPath) { action = value => { noteSound.AudioTouchMarvelousPath = value; }; }
-            else if (button == ButtonAudioClickPath)          { action = value => { noteSound.AudioClickPath = value; }; }
-            else if (button == ButtonAudioGuidePath)          { action = value => { noteSound.AudioGuidePath = value; }; }
-            else if (button == ButtonAudioTouchGoodPath)      { action = value => { noteSound.AudioTouchGoodPath = value; }; }
-            else if (button == ButtonAudioSlideMarvelousPath) { action = value => { noteSound.AudioSlideMarvelousPath = value; }; }
-            else if (button == ButtonAudioSlideGoodPath)      { action = value => { noteSound.AudioSlideGoodPath = value; }; }
-            else if (button == ButtonAudioSnapMarvelousPath)  { action = value => { noteSound.AudioSnapMarvelousPath = value; }; }
-            else if (button == ButtonAudioSnapGoodPath)       { action = value => { noteSound.AudioSnapGoodPath = value; }; }
-            else if (button == ButtonAudioHoldMarvelousPath)  { action = value => { noteSound.AudioHoldMarvelousPath = value; }; }
-            else if (button == ButtonAudioHoldGoodPath)       { action = value => { noteSound.AudioHoldGoodPath = value; }; }
-            else if (button == ButtonAudioHoldPath)           { action = value => { noteSound.AudioHoldPath = value; }; }
-            else if (button == ButtonAudioReHoldPath)         { action = value => { noteSound.AudioReHoldPath = value; }; }
-            else if (button == ButtonAudioChainPath)          { action = value => { noteSound.AudioChainPath = value; }; }
-            else if (button == ButtonAudioBonusMarvelousPath) { action = value => { noteSound.AudioBonusMarvelousPath = value; }; }
-            else if (button == ButtonAudioBonusGreatPath)     { action = value => { noteSound.AudioBonusGreatPath = value; }; }
-            else if (button == ButtonAudioRPath)              { action = value => { noteSound.AudioRPath = value; }; }
+            if      (button == ButtonAudioTouchMarvelousPath)       { action = value => { noteSound.AudioTouchMarvelousPath = value; }; }
+            else if (button == ButtonAudioClickPath)                { action = value => { noteSound.AudioClickPath = value; }; }
+            else if (button == ButtonAudioGuidePath)                { action = value => { noteSound.AudioGuidePath = value; }; }
+            else if (button == ButtonAudioTouchGoodPath)            { action = value => { noteSound.AudioTouchGoodPath = value; }; }
+            else if (button == ButtonAudioSlideMarvelousPath)       { action = value => { noteSound.AudioSlideMarvelousPath = value; }; }
+            else if (button == ButtonAudioSlideGoodPath)            { action = value => { noteSound.AudioSlideGoodPath = value; }; }
+            else if (button == ButtonAudioSnapMarvelousPath)        { action = value => { noteSound.AudioSnapMarvelousPath = value; }; }
+            else if (button == ButtonAudioSnapGoodPath)             { action = value => { noteSound.AudioSnapGoodPath = value; }; }
+            else if (button == ButtonAudioHoldMarvelousPath)        { action = value => { noteSound.AudioHoldMarvelousPath = value; }; }
+            else if (button == ButtonAudioHoldGoodPath)             { action = value => { noteSound.AudioHoldGoodPath = value; }; }
+            else if (button == ButtonAudioHoldSurfaceMarvelousPath) { action = value => { noteSound.AudioHoldSurfaceMarvelousPath = value; }; }
+            else if (button == ButtonAudioHoldSurfaceGoodPath)      { action = value => { noteSound.AudioHoldSurfaceGoodPath = value; }; }
+            else if (button == ButtonAudioChainPath)                { action = value => { noteSound.AudioChainPath = value; }; }
+            else if (button == ButtonAudioBonusMarvelousPath)       { action = value => { noteSound.AudioBonusMarvelousPath = value; }; }
+            else if (button == ButtonAudioBonusGreatPath)           { action = value => { noteSound.AudioBonusGreatPath = value; }; }
+            else if (button == ButtonAudioRPath)                    { action = value => { noteSound.AudioRPath = value; }; }
+            else if (button == ButtonAudioDamagePath)               { action = value => { noteSound.AudioDamagePath = value; }; }
 
             if (action == null) return;
             
@@ -334,24 +344,24 @@ public partial class NoteSoundEditorView : UserControl
         }
     }
     
-    private void TextBoxHoldLoopStartTime_OnLostFocus(object? sender, RoutedEventArgs e)
+    private void TextBoxHoldSurfaceMarvelousLoopStartTime_OnLostFocus(object? sender, RoutedEventArgs e)
     {
         if (blockEvents) return;
-        if (TextBoxHoldLoopStartTime == null) return;
+        if (TextBoxHoldSurfaceMarvelousLoopStartTime == null) return;
         if (CosmeticSystem.CosmeticItem is not NoteSound noteSound) return;
 
         try
         {
-            float oldValue = noteSound.HoldLoopStartTime;
-            float newValue = 1000 * Convert.ToSingle(TextBoxHoldLoopStartTime.Text ?? "", CultureInfo.InvariantCulture);
+            float oldValue = noteSound.HoldMarvelousLoopBeginTime;
+            float newValue = 1000 * Convert.ToSingle(TextBoxHoldSurfaceMarvelousLoopStartTime.Text ?? "", CultureInfo.InvariantCulture);
             if (oldValue == newValue) return;
 
-            UndoRedoSystem.CosmeticBranch.Push(new GenericEditOperation<float>(value => { noteSound.HoldLoopStartTime = value; }, oldValue, newValue));
+            UndoRedoSystem.CosmeticBranch.Push(new GenericEditOperation<float>(value => { noteSound.HoldMarvelousLoopBeginTime = value; }, oldValue, newValue));
         }
         catch (Exception ex)
         {
             // Reset Value
-            UndoRedoSystem.CosmeticBranch.Push(new GenericEditOperation<float>(value => { noteSound.HoldLoopStartTime = value; }, noteSound.HoldLoopStartTime, 0));
+            UndoRedoSystem.CosmeticBranch.Push(new GenericEditOperation<float>(value => { noteSound.HoldMarvelousLoopBeginTime = value; }, noteSound.HoldMarvelousLoopBeginTime, 0));
 
             if (ex is not (FormatException or OverflowException))
             {
@@ -360,24 +370,24 @@ public partial class NoteSoundEditorView : UserControl
         }
     }
 
-    private void TextBoxHoldLoopEndTime_OnLostFocus(object? sender, RoutedEventArgs e)
+    private void TextBoxHoldSurfaceMarvelousLoopEndTime_OnLostFocus(object? sender, RoutedEventArgs e)
     {
         if (blockEvents) return;
-        if (TextBoxHoldLoopEndTime == null) return;
+        if (TextBoxHoldSurfaceMarvelousLoopEndTime == null) return;
         if (CosmeticSystem.CosmeticItem is not NoteSound noteSound) return;
 
         try
         {
-            float oldValue = noteSound.HoldLoopEndTime;
-            float newValue = 1000 * Convert.ToSingle(TextBoxHoldLoopEndTime.Text ?? "", CultureInfo.InvariantCulture);
+            float oldValue = noteSound.HoldMarvelousLoopEndTime;
+            float newValue = 1000 * Convert.ToSingle(TextBoxHoldSurfaceMarvelousLoopEndTime.Text ?? "", CultureInfo.InvariantCulture);
             if (oldValue == newValue) return;
 
-            UndoRedoSystem.CosmeticBranch.Push(new GenericEditOperation<float>(value => { noteSound.HoldLoopEndTime = value; }, oldValue, newValue));
+            UndoRedoSystem.CosmeticBranch.Push(new GenericEditOperation<float>(value => { noteSound.HoldMarvelousLoopEndTime = value; }, oldValue, newValue));
         }
         catch (Exception ex)
         {
             // Reset Value
-            UndoRedoSystem.CosmeticBranch.Push(new GenericEditOperation<float>(value => { noteSound.HoldLoopEndTime = value; }, noteSound.HoldLoopEndTime, 0));
+            UndoRedoSystem.CosmeticBranch.Push(new GenericEditOperation<float>(value => { noteSound.HoldMarvelousLoopEndTime = value; }, noteSound.HoldMarvelousLoopEndTime, 0));
 
             if (ex is not (FormatException or OverflowException))
             {
@@ -386,24 +396,24 @@ public partial class NoteSoundEditorView : UserControl
         }
     }
 
-    private void TextBoxReHoldLoopStartTime_OnLostFocus(object? sender, RoutedEventArgs e)
+    private void TextBoxHoldSurfaceGoodLoopStartTime_OnLostFocus(object? sender, RoutedEventArgs e)
     {
         if (blockEvents) return;
-        if (TextBoxReHoldLoopStartTime == null) return;
+        if (TextBoxHoldSurfaceGoodLoopStartTime == null) return;
         if (CosmeticSystem.CosmeticItem is not NoteSound noteSound) return;
 
         try
         {
-            float oldValue = noteSound.ReHoldLoopStartTime;
-            float newValue = 1000 * Convert.ToSingle(TextBoxReHoldLoopStartTime.Text ?? "", CultureInfo.InvariantCulture);
+            float oldValue = noteSound.HoldGoodLoopBeginTime;
+            float newValue = 1000 * Convert.ToSingle(TextBoxHoldSurfaceGoodLoopStartTime.Text ?? "", CultureInfo.InvariantCulture);
             if (oldValue == newValue) return;
 
-            UndoRedoSystem.CosmeticBranch.Push(new GenericEditOperation<float>(value => { noteSound.ReHoldLoopStartTime = value; }, oldValue, newValue));
+            UndoRedoSystem.CosmeticBranch.Push(new GenericEditOperation<float>(value => { noteSound.HoldGoodLoopBeginTime = value; }, oldValue, newValue));
         }
         catch (Exception ex)
         {
             // Reset Value
-            UndoRedoSystem.CosmeticBranch.Push(new GenericEditOperation<float>(value => { noteSound.ReHoldLoopStartTime = value; }, noteSound.ReHoldLoopStartTime, 0));
+            UndoRedoSystem.CosmeticBranch.Push(new GenericEditOperation<float>(value => { noteSound.HoldGoodLoopBeginTime = value; }, noteSound.HoldGoodLoopBeginTime, 0));
 
             if (ex is not (FormatException or OverflowException))
             {
@@ -412,24 +422,24 @@ public partial class NoteSoundEditorView : UserControl
         }
     }
 
-    private void TextBoxReHoldLoopEndTime_OnLostFocus(object? sender, RoutedEventArgs e)
+    private void TextBoxHoldSurfaceGoodLoopEndTime_OnLostFocus(object? sender, RoutedEventArgs e)
     {
         if (blockEvents) return;
-        if (TextBoxReHoldLoopEndTime == null) return;
+        if (TextBoxHoldSurfaceGoodLoopEndTime == null) return;
         if (CosmeticSystem.CosmeticItem is not NoteSound noteSound) return;
 
         try
         {
-            float oldValue = noteSound.ReHoldLoopEndTime;
-            float newValue = 1000 * Convert.ToSingle(TextBoxReHoldLoopEndTime.Text ?? "", CultureInfo.InvariantCulture);
+            float oldValue = noteSound.HoldGoodLoopEndTime;
+            float newValue = 1000 * Convert.ToSingle(TextBoxHoldSurfaceGoodLoopEndTime.Text ?? "", CultureInfo.InvariantCulture);
             if (oldValue == newValue) return;
 
-            UndoRedoSystem.CosmeticBranch.Push(new GenericEditOperation<float>(value => { noteSound.ReHoldLoopEndTime = value; }, oldValue, newValue));
+            UndoRedoSystem.CosmeticBranch.Push(new GenericEditOperation<float>(value => { noteSound.HoldGoodLoopEndTime = value; }, oldValue, newValue));
         }
         catch (Exception ex)
         {
             // Reset Value
-            UndoRedoSystem.CosmeticBranch.Push(new GenericEditOperation<float>(value => { noteSound.ReHoldLoopEndTime = value; }, noteSound.ReHoldLoopEndTime, 0));
+            UndoRedoSystem.CosmeticBranch.Push(new GenericEditOperation<float>(value => { noteSound.HoldGoodLoopEndTime = value; }, noteSound.HoldGoodLoopEndTime, 0));
 
             if (ex is not (FormatException or OverflowException))
             {

@@ -449,6 +449,11 @@ CosmeticEditor.Emblem.Property.EmblemImage,Emblem Image,-,-,-
 CosmeticEditor.Icon.Property.IconImage,Icon Image,-,-,-
 CosmeticEditor.Icon.Property.EnableShading,Enable Shading,-,-,-
 CosmeticEditor.JudgementLineColor.Property.JudgementLineColorImage,Judgement Line Color Image,-,-,-
+CosmeticEditor.JudgementLineColor.Property.SessionInfoColor,Session Info Color,-,-,-
+CosmeticEditor.JudgementLineColor.Property.TopDisplayLabelColor,Top Label Color,-,-,-
+CosmeticEditor.JudgementLineColor.Property.TopDisplayValueAboveBestColor,Top Above Best Color,-,-,-
+CosmeticEditor.JudgementLineColor.Property.TopDisplayValueBelowBestColor,Top Below Best Color,-,-,-
+CosmeticEditor.JudgementLineColor.Property.TitleColor,Title Color,-,-,-
 CosmeticEditor.Navigator.Header.Metadata,Metadata,-,-,-
 CosmeticEditor.Navigator.Header.Textures,Textures,-,-,-
 CosmeticEditor.Navigator.Header.Dialogues,Dialogues,-,-,-
@@ -474,11 +479,11 @@ CosmeticEditor.Navigator.Property.Texture.SeeYouStageUpFailed,See You (Stage-Up 
 CosmeticEditor.Navigator.Property.Texture.SeeYouStandardGood,See You (Good),-,-,-
 CosmeticEditor.Navigator.Property.Texture.SeeYouStandardNeutral,See You (Neutral),-,-,-
 CosmeticEditor.Navigator.Property.Texture.SeeYouStandardBad,See You (Bad),-,-,-
-CosmeticEditor.Navigator.Property.Texture.SeeYouStageUpClear,LEDs See You (Stage-Up Clear),-,-,-
-CosmeticEditor.Navigator.Property.Texture.SeeYouStageUpFailed,LEDs See You (Stage-Up Failed),-,-,-
-CosmeticEditor.Navigator.Property.Texture.SeeYouStandardGood,LEDs See You (Good),-,-,-
-CosmeticEditor.Navigator.Property.Texture.SeeYouStandardNeutral,LEDs See You (Neutral),-,-,-
-CosmeticEditor.Navigator.Property.Texture.SeeYouStandardBad,LEDs See You (Bad),-,-,-
+CosmeticEditor.Navigator.Property.Texture.LedSeeYouStageUpClear,LEDs See You (Stage-Up Clear),-,-,-
+CosmeticEditor.Navigator.Property.Texture.LedSeeYouStageUpFailed,LEDs See You (Stage-Up Failed),-,-,-
+CosmeticEditor.Navigator.Property.Texture.LedSeeYouStandardGood,LEDs See You (Good),-,-,-
+CosmeticEditor.Navigator.Property.Texture.LedSeeYouStandardNeutral,LEDs See You (Neutral),-,-,-
+CosmeticEditor.Navigator.Property.Texture.LedSeeYouStandardBad,LEDs See You (Bad),-,-,-
 CosmeticEditor.Navigator.Property.Texture.Expression.Neutral.A,Neutral (Eyes Open),-,-,-
 CosmeticEditor.Navigator.Property.Texture.Expression.Neutral.B,Neutral (Eyes Half-Open),-,-,-
 CosmeticEditor.Navigator.Property.Texture.Expression.Neutral.C,Neutral (Eyes Closed),-,-,-
@@ -532,16 +537,17 @@ CosmeticEditor.NoteSound.Property.SnapMarvelous,Snap (MARVELOUS),-,-,-
 CosmeticEditor.NoteSound.Property.SnapGood,Snap (GOOD),-,-,-
 CosmeticEditor.NoteSound.Property.HoldMarvelous,Hold (MARVELOUS),-,-,-
 CosmeticEditor.NoteSound.Property.HoldGood,Hold (GOOD),-,-,-
-CosmeticEditor.NoteSound.Property.Hold,Hold,-,-,-
-CosmeticEditor.NoteSound.Property.ReHold,Re-Hold,-,-,-
+CosmeticEditor.NoteSound.Property.HoldSurfaceMarvelous,Hold Surface (MARVELOUS),-,-,-
+CosmeticEditor.NoteSound.Property.HoldSurfaceGood,Hold Surface (GOOD),-,-,-
 CosmeticEditor.NoteSound.Property.Chain,Chain,-,-,-
 CosmeticEditor.NoteSound.Property.BonusMarvelous,Bonus Effect (MARVELOUS),-,-,-
-CosmeticEditor.NoteSound.Property.BonusGreat,Bonus Effect (GREAT/GOOD),-,-,-
+CosmeticEditor.NoteSound.Property.BonusGreat,Bonus Effect (GREAT),-,-,-
 CosmeticEditor.NoteSound.Property.R,R-Note Effect,-,-,-
-CosmeticEditor.NoteSound.Property.HoldLoopStartTime,Hold Loop Start,-,-,-
-CosmeticEditor.NoteSound.Property.HoldLoopEndTime,Hold Loop End,-,-,-
-CosmeticEditor.NoteSound.Property.ReHoldLoopStartTime,Re-Hold Loop Start,-,-,-
-CosmeticEditor.NoteSound.Property.ReHoldLoopEndTime,Re-Hold Loop End,-,-,-
+CosmeticEditor.NoteSound.Property.Damage,Damage,-,-,-
+CosmeticEditor.NoteSound.Property.HoldSurfaceMarvelousLoopStartTime,Hold Loop Start (MARVELOUS),-,-,-
+CosmeticEditor.NoteSound.Property.HoldSurfaceMarvelousLoopEndTime,Hold Loop End (MARVELOUS),-,-,-
+CosmeticEditor.NoteSound.Property.HoldSurfaceGoodLoopStartTime,Hold Loop Start (GOOD),-,-,-
+CosmeticEditor.NoteSound.Property.HoldSurfaceGoodLoopEndTime,Hold Loop End (GOOD),-,-,-
 CosmeticEditor.Plate.Property.PlateImage,Plate Image,-,-,-
 CosmeticEditor.Plate.Property.TitleLabelColor,Title Label Color,-,-,-
 CosmeticEditor.Plate.Property.LevelLabelColor,Level Label Color,-,-,-
@@ -556,38 +562,43 @@ CosmeticEditor.SystemMusic.Property.AudioSelectPath,Select Audio Path,-,-,-
 CosmeticEditor.SystemMusic.Property.AudioResultPath,Result Audio Path,-,-,-
 CosmeticEditor.SystemMusic.Property.AudioStageUpSelectPath,Stage-Up Select Audio Path,-,-,-
 CosmeticEditor.SystemMusic.Property.AudioStageUpSecretPath,Stage-Up Secret Audio Path,-,-,-
+CosmeticEditor.SystemMusic.Property.AudioMyRoomPath,My Room Audio Path,-,-,-
 CosmeticEditor.SystemMusic.Property.AudioSeeYouPath,See-You Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioLoginPath,Login Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioLoginCardSuccessPath,Login Card Success Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioLoginCardErrorPath,Login Card Error Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioCycleModePath,Cycle Mode Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioCycleFolderPath,Cycle Folder Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioCycleSongPath,Cycle Song Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioCycleOptionPath,Cycle Option Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioSelectOkPath,Select Ok Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioSelectBackPath,Select Back Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioSelectDeniedPath,Select Denied Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioSelectDecidePath,Select Decide Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioSelectPreviewSongPath,Select Preview Song Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioSelectStartSongPath,Select Start Song Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioSelectStartSongAltPath,Select Start Song Alt Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioFavoriteAddPath,Favorite Add Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioFavoriteRemovePath,Favorite Remove Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioLevelUpCountPath,Level Up Count Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioLevelUpFinishedPath,Level Up Finished Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioResultScoreCountPath,Result Score Count Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioResultScoreFinishedPath,Result Score Finished Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioResultRateBadPath,Result Rate Bad Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioResultRateGoodPath,Result Rate Good Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioRhythmGameReadyPath,Rhythm Game Ready Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioRhythmGameFailPath,Rhythm Game Fail Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioRhythmGameClearPath,Rhythm Game Clear Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioRhythmGameSpecialClearPath,Rhythm Game Special Clear Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioTimerWarningPath,Timer Warning Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioTextboxAppearPath,Textbox Appear Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioMessageAlertPath,Message Alert Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioWindmillSwitchPath,Windmill Switch Audio Path,-,-,-
-CosmeticEditor.SystemSound.Property.AudioStageUpClearPath,Stage-Up Clear Audio Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioAlertBadPath,Audio Alert Bad Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioAlertGoodPath,Audio Alert Good Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioLoginPath,Audio Login Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioLoginCardSuccessPath,Audio Login Card Success Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioLoginCardErrorPath,Audio Login Card Error Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioCycleModePath,Audio Cycle Mode Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioCycleFolderPath,Audio Cycle Folder Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioCycleSongPath,Audio Cycle Song Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioCycleOptionPath,Audio Cycle Option Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioSelectOkPath,Audio Select Ok Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioSelectBackPath,Audio Select Back Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioSelectDeniedPath,Audio Select Denied Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioSelectDecidePath,Audio Select Decide Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioSelectPreviewSongPath,Audio Select Preview Song Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioSelectStartSongPath,Audio Select Start Song Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioSelectStartSongAltPath,Audio Select Start Song Alt Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioFavoriteAddPath,Audio Favorite Add Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioFavoriteRemovePath,Audio Favorite Remove Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioLevelUpCountPath,Audio Level Up Count Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioLevelUpCountEndPath,Audio Level Up Count End Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioGateCountPath,Audio Gate Count Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioGateCountEndPath,Audio Gate Count End Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioItemGetPath,Audio Item Get Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioStageUpClearPath,Audio Stage Up Clear Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioResultScoreCountPath,Audio Result Score Count Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioResultScoreCountEndPath,Audio Result Score Count End Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioResultRateBadPath,Audio Result Rate Bad Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioResultRateGoodPath,Audio Result Rate Good Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioRhythmGameReadyPath,Audio Rhythm Game Ready Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioRhythmGameFailPath,Audio Rhythm Game Fail Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioRhythmGameClearPath,Audio Rhythm Game Clear Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioRhythmGameSpecialClearPath,Audio Rhythm Game Special Clear Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioTimerWarningPath,Audio Timer Warning Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioTextboxAppearPath,Audio Textbox Appear Path,-,-,-
+CosmeticEditor.SystemSound.Property.AudioWindmillSwitchPath,Audio Windmill Switch Path,-,-,-
 CosmeticEditor.Title.Property.Message,Title Message,-,-,-
 Main.Window.Title,SATURN EDIT — Main Window,-,-,-
 Main.ToolTip.Update,Update Available!,-,-,-
