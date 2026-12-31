@@ -168,7 +168,7 @@ public partial class PlaybackView : UserControl
         UpdateSeekSlider();
         UpdateLoopMarkers();
         UpdateBookmarks();
-        waveform = AudioChannel.GetWaveformData(ChartSystem.Entry.AudioPath);
+        waveform = AudioChannel.GetWaveformData(ChartSystem.Entry.AbsoluteAudioPath);
     }
 
     private void OnLoopChanged(object? sender, EventArgs e)

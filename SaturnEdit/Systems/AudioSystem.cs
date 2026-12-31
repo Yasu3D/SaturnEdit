@@ -372,7 +372,7 @@ public static class AudioSystem
                 return;
             }
 
-            AudioChannelAudio = new(ChartSystem.Entry.AudioPath);
+            AudioChannelAudio = new(ChartSystem.Entry.AbsoluteAudioPath);
             
             OnVolumeChanged(null, EventArgs.Empty);
             OnTimestampSeeked(null, EventArgs.Empty);
